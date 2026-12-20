@@ -1,78 +1,217 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101c2c"><title>The Choosy Investor | CEO Marketing Intelligence</title>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b1422">
+<title>The Choosy Investor | Master CEO Dashboard</title>
 <style>
-:root{--navy:#101c2c;--panel:#18283c;--muted:#9aabc0;--line:#2b3d52;--teal:#39c2b2;--blue:#79aefc;--amber:#f3bd69;--red:#f17f7f}*{box-sizing:border-box}body{margin:0;background:#0c1726;color:#edf3fa;font:14px Inter,system-ui,-apple-system,Segoe UI,sans-serif}header{padding:24px clamp(16px,4vw,48px);border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}h1{font-size:23px;margin:0 0 6px}h2{font-size:16px;margin:0 0 16px}p{color:var(--muted);margin:0}.tag{font-size:11px;color:#bcece6;border:1px solid #27665f;border-radius:20px;padding:6px 10px}.wrap{padding:24px clamp(16px,4vw,48px);max-width:1500px;margin:auto}.notice{padding:12px 14px;border:1px solid #705d36;background:#2d281d;color:#f6dba9;border-radius:10px;margin-bottom:18px}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:18px}.panel,.kpi{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}.kpi small{color:var(--muted)}.kpi strong{display:block;font-size:25px;margin:8px 0}.up{color:var(--teal);font-size:12px}.down{color:var(--red);font-size:12px}.layout{display:grid;grid-template-columns:1.25fr 1fr;gap:14px;margin-bottom:14px}.bars{display:grid;gap:13px}.barrow{display:grid;grid-template-columns:100px 1fr 60px;gap:10px;align-items:center}.track{height:10px;background:#26384d;border-radius:20px;overflow:hidden}.fill{height:100%;background:var(--teal);border-radius:20px}.fill.blue{background:var(--blue)}.fill.amber{background:var(--amber)}.funnel{display:grid;gap:9px}.stage{display:flex;justify-content:space-between;align-items:center;background:#203249;border-radius:8px;padding:10px 12px}.stage b{font-size:15px}.tablewrap{overflow:auto}table{border-collapse:collapse;width:100%;min-width:640px}th,td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line);white-space:nowrap}th{color:var(--muted);font-weight:500;font-size:12px}td{font-size:13px}.status{color:var(--teal)}.muted{color:var(--muted)}.decision{border-left:3px solid var(--teal);padding:3px 0 3px 13px;margin:12px 0}.decision b{display:block;margin-bottom:4px}.foot{color:#7f91a8;font-size:11px;margin:18px 0 4px}@media(max-width:850px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.layout{grid-template-columns:1fr}}@media(max-width:440px){.grid{gap:8px}.kpi{padding:13px}.kpi strong{font-size:21px}.panel{padding:14px}.barrow{grid-template-columns:78px 1fr 48px;font-size:12px}}
-</style></head><body>
-<header><div><h1>The Choosy Investor</h1><p>CEO marketing & sales intelligence dashboard</p></div><span class="tag">DEMO DATA · NOT LIVE CONNECTED</span></header>
-<main class="wrap"><div class="notice"><b>Important:</b> This is a working dashboard prototype populated with synthetic campaign, lead and sales data. Connect actual ad-platform and CRM exports before making budget decisions.</div>
-<div class="grid">
-<div class="kpi"><small>Total marketing spend</small><strong>₹18.6L</strong><span class="up">Demo period · 90 days</span></div>
-<div class="kpi"><small>Leads generated</small><strong>1,248</strong><span class="up">Blended CPL ₹1,490</span></div>
-<div class="kpi"><small>Qualified leads</small><strong>286</strong><span class="up">22.9% of total leads</span></div>
-<div class="kpi"><small>Bookings</small><strong>12</strong><span class="up">Demo conversion 0.96%</span></div>
-</div>
-<div class="layout">
-<section class="panel"><h2>Spend allocation by channel</h2><div class="bars">
-<div class="barrow"><span>Google Ads</span><div class="track"><div class="fill" style="width:38%"></div></div><b>₹7.1L</b></div>
-<div class="barrow"><span>Meta</span><div class="track"><div class="fill blue" style="width:32%"></div></div><b>₹5.9L</b></div>
-<div class="barrow"><span>Portals</span><div class="track"><div class="fill amber" style="width:20%"></div></div><b>₹3.7L</b></div>
-<div class="barrow"><span>Other</span><div class="track"><div class="fill" style="width:10%"></div></div><b>₹1.9L</b></div></div></section>
-<section class="panel"><h2>Lead funnel</h2><div class="funnel">
-<div class="stage"><span>All leads</span><b>1,248</b></div><div class="stage"><span>Contacted</span><b>874 · 70%</b></div><div class="stage"><span>Qualified</span><b>286 · 23%</b></div><div class="stage"><span>Site visits</span><b>94 · 7.5%</b></div><div class="stage"><span>Bookings</span><b>12 · 1.0%</b></div></div></section>
-</div>
-<div class="layout">
-<section class="panel"><h2>Channel efficiency</h2><div class="tablewrap"><table><thead><tr><th>Channel</th><th>Spend</th><th>Leads</th><th>CPL</th><th>Qualified</th></tr></thead><tbody>
-<tr><td>Google Ads</td><td>₹7.1L</td><td>390</td><td>₹1,821</td><td>118</td></tr><tr><td>Meta Ads</td><td>₹5.9L</td><td>510</td><td>₹1,157</td><td>91</td></tr><tr><td>Property portals</td><td>₹3.7L</td><td>260</td><td>₹1,423</td><td>58</td></tr><tr><td>Other / referral</td><td>₹1.9L</td><td>88</td><td>₹2,159</td><td>19</td></tr></tbody></table></div></section>
-<section class="panel"><h2>CEO decision signals</h2>
-<div class="decision"><b>Protect high-intent search</b><p>Google contributes a large share of qualified leads in this demo. Review search-term quality and project-level conversion before scaling.</p></div>
-<div class="decision"><b>Improve Meta lead quality</b><p>Meta has the lowest demo CPL, but qualification rate trails search. Test stronger qualification questions and audience exclusions.</p></div>
-<div class="decision"><b>Audit portal economics</b><p>Compare portal spend against site visits, bookings and developer commission realised—not lead volume alone.</p></div></section>
-</div>
-<section class="panel" style="margin-bottom:14px"><h2>Project performance snapshot</h2><div class="tablewrap"><table><thead><tr><th>Project</th><th>Location</th><th>Indicative price</th><th>Leads</th><th>Visits</th><th>Bookings</th></tr></thead><tbody>
-<tr><td>Lodha Sarjapur</td><td>Bengaluru · Sarjapur</td><td>₹1.79 Cr</td><td>186</td><td>16</td><td>3</td></tr>
-<tr><td>Godrej Regal Pavilion</td><td>Hyderabad · Rajendra Nagar</td><td>₹1.10 Cr</td><td>174</td><td>14</td><td>2</td></tr>
-<tr><td>Birla Evam</td><td>Pune · Manjari</td><td>₹77 L</td><td>153</td><td>11</td><td>1</td></tr>
-<tr><td>Hiranandani</td><td>Pune · Hinjewadi</td><td>₹54.99 L</td><td>142</td><td>13</td><td>2</td></tr>
-<tr><td>Godrej Eternal Palms</td><td>Navi Mumbai · Sanpada</td><td>₹2.99 Cr</td><td>118</td><td>9</td><td>1</td></tr>
-<tr><td>TVS Emrald</td><td>Bengaluru · Thanisandra</td><td>₹1.32 Cr</td><td>166</td><td>12</td><td>1</td></tr>
-<tr><td>Godrej AeroPhase</td><td>Navi Mumbai · Panvel</td><td>₹1.19 Cr</td><td>151</td><td>10</td><td>1</td></tr>
-<tr><td>Godrej MSR City</td><td>Bengaluru · Shettigere</td><td>₹1.30 Cr</td><td>158</td><td>9</td><td>1</td></tr></tbody></table></div></section>
-<section class="panel" id="period-report" style="margin-bottom:14px">
-<style>
-.period-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}.period-tabs button{border:1px solid var(--line);background:#203249;color:#edf3fa;border-radius:8px;padding:9px 14px;cursor:pointer}.period-tabs button.active{background:#235b59;border-color:var(--teal)}.report-kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:14px 0}.report-kpi{background:#203249;border-radius:10px;padding:12px}.report-kpi small{color:var(--muted);display:block}.report-kpi b{display:block;font-size:19px;margin:6px 0}.report-kpi em{font-style:normal;font-size:11px;color:var(--teal)}.report-head{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:12px}.report-table{overflow:auto}.report-table table{min-width:900px}.report-table tr.selected{background:#203249}.report-note{font-size:12px;color:var(--muted);margin-top:12px}@media(max-width:700px){.report-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+:root{--bg:#0b1422;--surface:#121f31;--surface2:#192a40;--line:#293d55;--text:#edf3fb;--muted:#9aabc0;--teal:#45c4b5;--blue:#82b2ff;--gold:#f0bd70;--red:#f08080;--green:#8bd4a7}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:14px/1.5 Inter,system-ui,-apple-system,Segoe UI,sans-serif}
+.top{position:sticky;top:0;z-index:10;background:#0e1a2b;border-bottom:1px solid var(--line);padding:15px clamp(14px,3vw,34px)}
+.toprow{max-width:1600px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}.brand h1{font-size:19px;margin:0}.brand p{font-size:12px;color:var(--muted);margin:2px 0 0}.demo{border:1px solid #745e34;background:#2a261d;color:#f2d9a9;border-radius:20px;padding:5px 10px;font-size:10px;font-weight:700;letter-spacing:.06em}
+nav{max-width:1600px;margin:13px auto 0;display:flex;gap:6px;overflow-x:auto;padding-bottom:2px}nav a{color:#b7c6d8;text-decoration:none;padding:8px 11px;border-radius:8px;white-space:nowrap;font-size:12px}nav a:hover,nav a.active{background:#203b52;color:#fff}
+main{max-width:1600px;margin:auto;padding:22px clamp(14px,3vw,34px) 50px}
+.intro{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:18px}.intro h2{font-size:22px;margin:0}.intro p{color:var(--muted);margin:4px 0 0}
+.filters{display:flex;gap:8px;flex-wrap:wrap}.filters select,.filters input{background:var(--surface2);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:9px 11px;font:inherit;min-width:125px}
+.notice{background:#2b271e;border:1px solid #705c35;color:#f3d9a7;border-radius:10px;padding:11px 14px;margin-bottom:18px;font-size:12px}
+.section{margin:24px 0 0;scroll-margin-top:140px}.sectionhead{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap;margin-bottom:12px}.sectionhead h2{font-size:17px;margin:0}.sectionhead p{color:var(--muted);margin:3px 0 0;font-size:12px}
+.kpis{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}.kpi,.panel{background:var(--surface);border:1px solid var(--line);border-radius:13px}.kpi{padding:14px}.kpi label{color:var(--muted);font-size:11px}.kpi strong{display:block;font-size:23px;margin:7px 0 3px}.kpi small{color:var(--teal);font-size:11px}
+.grid2{display:grid;grid-template-columns:1.15fr .85fr;gap:12px}.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.panel{padding:16px;min-width:0}.panel h3{font-size:14px;margin:0 0 13px}.subtle{color:var(--muted);font-size:11px}
+.tablewrap{overflow:auto}table{width:100%;border-collapse:collapse;min-width:680px}th,td{text-align:left;padding:10px 9px;border-bottom:1px solid var(--line);white-space:nowrap;font-size:12px}th{color:var(--muted);font-size:10px;text-transform:uppercase;letter-spacing:.045em;font-weight:600}td strong{font-weight:650}.pill{display:inline-block;border-radius:20px;padding:3px 8px;background:#20384d;color:#b9d9ef;font-size:10px}.pill.good{background:#173c38;color:#9ce4d8}.pill.warn{background:#45351f;color:#f2cf91}.pill.bad{background:#462b32;color:#f2a5a5}
+.barlist{display:grid;gap:13px}.barrow{display:grid;grid-template-columns:115px 1fr 55px;align-items:center;gap:9px;font-size:12px}.track{height:9px;background:#263a51;border-radius:20px;overflow:hidden}.fill{height:100%;background:var(--teal);border-radius:20px}.fill.blue{background:var(--blue)}.fill.gold{background:var(--gold)}.fill.red{background:var(--red)}
+.citycards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.city{padding:13px;background:var(--surface2);border:1px solid var(--line);border-radius:11px}.city b{display:block;font-size:15px}.city strong{font-size:21px;display:block;margin:6px 0 0}.city span{font-size:11px;color:var(--muted)}
+.funnel{display:grid;gap:7px}.funnelrow{display:flex;justify-content:space-between;background:var(--surface2);padding:9px 11px;border-radius:8px}.funnelrow b{font-size:13px}
+.insight{border-left:3px solid var(--teal);padding:2px 0 2px 11px;margin:12px 0}.insight b{display:block;margin-bottom:3px}.insight p{color:var(--muted);font-size:12px;margin:0}
+.reporttabs{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:12px}.reporttabs button{background:var(--surface2);border:1px solid var(--line);color:var(--text);padding:8px 13px;border-radius:8px;cursor:pointer}.reporttabs button.active{border-color:var(--teal);background:#1c4547}
+.footer{color:#7f91a8;font-size:11px;margin-top:25px;border-top:1px solid var(--line);padding-top:15px}
+@media(max-width:1100px){.kpis{grid-template-columns:repeat(3,minmax(0,1fr))}.citycards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.grid2,.grid3{grid-template-columns:1fr}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.kpi strong{font-size:20px}.section{scroll-margin-top:165px}}
+@media(max-width:390px){.filters select{flex:1;min-width:0}.barrow{grid-template-columns:85px 1fr 48px}.panel{padding:12px}}
 </style>
-<div class="report-head"><div><h2 style="margin-bottom:5px">Week-wise, month-wise & quarter-wise reports</h2><p>Compare spend, lead quality, sales outcomes and cash realisation by reporting period.</p></div><span class="tag">SYNTHETIC DEMO</span></div>
-<div class="period-tabs" role="tablist"><button class="active" data-period="week" type="button">Week-wise</button><button data-period="month" type="button">Month-wise</button><button data-period="quarter" type="button">Quarter-wise</button></div>
-<div class="report-head"><div><b id="period-title">Weekly performance</b><p id="period-subtitle">Last 8 reporting weeks · illustrative data</p></div><span class="tag" id="period-comparison">Latest period vs previous period</span></div>
-<div class="report-kpis" id="period-kpis"><div class="report-kpi"><small>Marketing spend</small><b>₹2.3L</b><em>Illustrative</em></div><div class="report-kpi"><small>Leads</small><b>153</b><em>Illustrative</em></div><div class="report-kpi"><small>Sales Qualified Leads</small><b>34</b><em>Illustrative</em></div><div class="report-kpi"><small>Bookings</small><b>2</b><em>Illustrative</em></div></div>
-<div class="report-table"><table><thead><tr><th>Period</th><th>Spend</th><th>Leads</th><th>MQL</th><th>SQL</th><th>Site visits</th><th>Bookings</th><th>GTV</th><th>Commission earned</th><th>Cash collected</th><th>Cost / SQL</th></tr></thead><tbody id="period-rows"><tr><td>Week 52</td><td>₹2.3L</td><td>153</td><td>53</td><td>34</td><td>14</td><td>2</td><td>₹3.1 Cr</td><td>₹4.7L</td><td>₹2.4L</td><td>₹6,765</td></tr></tbody></table></div>
-<p class="report-note">Date logic must use separate event dates: lead-created date, SQL-qualified date, site-visit date, booking date, commission-earned/due date and cash-receipt date. This prevents a booking or collection from being incorrectly attributed to the lead-generation week. All displayed values are synthetic and are not actual company performance.</p>
-</section>
-<script>
-(function(){
-const data={
-week:{title:'Weekly performance',sub:'Last 8 reporting weeks · illustrative data',rows:[
-['Week 45','₹1.7L',118,39,23,9,1,'₹1.2 Cr','₹1.8L','₹0.9L','₹7,391'],['Week 46','₹1.8L',126,42,25,10,1,'₹1.4 Cr','₹2.1L','₹1.2L','₹7,200'],['Week 47','₹1.9L',131,44,26,10,1,'₹1.3 Cr','₹2.0L','₹1.0L','₹7,308'],['Week 48','₹2.0L',134,45,27,11,1,'₹1.5 Cr','₹2.3L','₹1.1L','₹7,407'],['Week 49','₹1.9L',137,46,28,11,1,'₹1.6 Cr','₹2.4L','₹1.2L','₹6,786'],['Week 50','₹2.1L',142,48,31,12,2,'₹2.8 Cr','₹4.2L','₹2.1L','₹6,774'],['Week 51','₹2.2L',148,51,32,13,2,'₹2.6 Cr','₹3.9L','₹2.0L','₹6,875'],['Week 52','₹2.3L',153,53,34,14,2,'₹3.1 Cr','₹4.7L','₹2.4L','₹6,765']]},
-month:{title:'Monthly performance',sub:'Monthly trend · illustrative data',rows:[
-['Jul 2026','₹6.8L',420,139,82,31,3,'₹4.1 Cr','₹6.2L','₹3.1L','₹8,293'],['Aug 2026','₹7.1L',448,148,88,34,3,'₹4.5 Cr','₹6.8L','₹3.4L','₹8,068'],['Sep 2026','₹7.4L',470,157,94,36,4,'₹5.8 Cr','₹8.7L','₹4.4L','₹7,872'],['Oct 2026','₹7.2L',461,154,91,35,3,'₹4.6 Cr','₹6.9L','₹3.5L','₹7,912'],['Nov 2026','₹7.8L',492,166,101,39,4,'₹6.1 Cr','₹9.2L','₹4.6L','₹7,723'],['Dec 2026','₹8.1L',516,175,108,42,5,'₹7.4 Cr','₹11.1L','₹5.6L','₹7,500']]},
-quarter:{title:'Quarterly performance',sub:'Quarter-on-quarter trend · illustrative data',rows:[
-['Q1 FY27','₹18.2L','1,180','390','232','88','9','₹12.1 Cr','₹18.2L','₹9.1L','₹7,845'],['Q2 FY27','₹20.1L','1,264','423','256','101','10','₹14.8 Cr','₹22.2L','₹11.1L','₹7,852'],['Q3 FY27','₹23.1L','1,469','495','300','116','12','₹18.1 Cr','₹27.2L','₹13.6L','₹7,700'],['Q4 FY27','₹24.0L','1,520','514','315','123','13','₹19.4 Cr','₹29.1L','₹14.6L','₹7,619']]}
-};
-function render(key){
-const d=data[key], rows=d.rows, last=rows[rows.length-1], prev=rows[rows.length-2];
-document.getElementById('period-title').textContent=d.title;
-document.getElementById('period-subtitle').textContent=d.sub;
-document.getElementById('period-comparison').textContent='Compare '+last[0]+' with '+prev[0];
-document.querySelectorAll('.period-tabs button').forEach(b=>b.classList.toggle('active',b.dataset.period===key));
-const labels=['Marketing spend','Leads','Sales Qualified Leads','Bookings'], values=[last[1],last[2],last[4],last[6]];
-document.getElementById('period-kpis').innerHTML=labels.map((v,i)=>'<div class="report-kpi"><small>'+v+'</small><b>'+values[i]+'</b><em>Latest reporting period</em></div>').join('');
-document.getElementById('period-rows').innerHTML=rows.map((r,i)=>'<tr class="'+(i===rows.length-1?'selected':'')+'">'+r.map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('');
-}
-document.querySelectorAll('.period-tabs button').forEach(b=>b.addEventListener('click',()=>render(b.dataset.period)));
-render('week');
-})();
-</script>
+</head>
+<body>
+<header class="top">
+ <div class="toprow"><div class="brand"><h1>The Choosy Investor</h1><p>Master marketing, sales & revenue intelligence</p></div><span class="demo">DEMO DATA · NOT LIVE CRM</span></div>
+ <nav aria-label="Dashboard sections">
+  <a href="#overview" class="active">Overview</a><a href="#sales">Sales Team</a><a href="#cities">City & Projects</a><a href="#attribution">Campaigns</a><a href="#funnel">SQL Funnel</a><a href="#reports">Period Reports</a><a href="#finance">Financials</a><a href="#leads">Lead Register</a>
+ </nav>
+</header>
+<main>
+<div class="intro"><div><h2>CEO Performance Overview</h2><p>One view from marketing investment to sales conversion and realised cash.</p></div>
+<div class="filters"><select id="globalPeriod"><option>Last 90 days</option><option>This month</option><option>This quarter</option><option>Financial year</option></select><select id="globalCity"><option value="all">All cities</option><option>Bengaluru</option><option>Hyderabad</option><option>Pune</option><option>Navi Mumbai</option></select><select id="globalOwner"><option value="all">All sales owners</option><option>Riya Shah</option><option>Aarav Mehta</option><option>Neha Iyer</option><option>Kabir Rao</option><option>Ananya Das</option><option>Ishaan Kapoor</option></select></div></div>
+<div class="notice"><b>Data status:</b> This is a structured interface prototype. All lead, spend, SQL, salesperson, city performance, booking and financial figures below are synthetic examples. The project names and indicative prices are based on the earlier website snapshot. No live CRM, ad account, telephony or accounting data is connected.</div>
 
-<section class="panel"><h2>What the CEO should review weekly</h2><div class="grid" style="margin:0;grid-template-columns:repeat(3,minmax(0,1fr))"><div><b>1. Revenue attribution</b><p>Connect lead → visit → booking → agreement → commission received.</p></div><div><b>2. Campaign profitability</b><p>Compare cost per qualified lead, visit, booking and realised commission.</p></div><div><b>3. Allocation decisions</b><p>Move budget only after sufficient conversion volume and sales feedback.</p></div></div></section>
-<p class="foot">Project names and indicative prices reflect a website snapshot; all performance, spend, lead, visit and booking figures on this screen are synthetic examples. Not suitable for actual investment or budget decisions until reconciled with source systems.</p>
-</main></body></html>
+<section class="section" id="overview">
+ <div class="sectionhead"><div><h2>1. Business snapshot</h2><p>Core CEO KPIs across the complete acquisition-to-cash journey.</p></div></div>
+ <div class="kpis">
+  <div class="kpi"><label>Marketing spend</label><strong>₹18.6L</strong><small>Demo · 90 days</small></div>
+  <div class="kpi"><label>Total leads</label><strong>1,248</strong><small>100% lead records</small></div>
+  <div class="kpi"><label>Sales Qualified Leads</label><strong>286</strong><small>22.9% of leads</small></div>
+  <div class="kpi"><label>Site visits completed</label><strong>94</strong><small>32.9% of SQLs</small></div>
+  <div class="kpi"><label>Bookings</label><strong>12</strong><small>4.2% of SQLs</small></div>
+  <div class="kpi"><label>Cash collected</label><strong>₹11.2L</strong><small>Demo collection ledger</small></div>
+ </div>
+ <div class="grid2" style="margin-top:12px">
+  <div class="panel"><h3>Acquisition channel spend</h3><div class="barlist">
+   <div class="barrow"><span>Google Ads</span><div class="track"><div class="fill" style="width:38%"></div></div><b>₹7.1L</b></div>
+   <div class="barrow"><span>Meta Ads</span><div class="track"><div class="fill blue" style="width:32%"></div></div><b>₹5.9L</b></div>
+   <div class="barrow"><span>Portals</span><div class="track"><div class="fill gold" style="width:20%"></div></div><b>₹3.7L</b></div>
+   <div class="barrow"><span>Other</span><div class="track"><div class="fill red" style="width:10%"></div></div><b>₹1.9L</b></div>
+  </div></div>
+  <div class="panel"><h3>CEO attention points</h3>
+   <div class="insight"><b>Lead volume is not the outcome</b><p>Judge channels by SQLs, completed visits, bookings and realised commission—not CPL alone.</p></div>
+   <div class="insight"><b>Sales follow-up is a conversion lever</b><p>Track first-response time, next follow-up due date and ageing for every assigned lead.</p></div>
+   <div class="insight"><b>Cash must be reconciled to bookings</b><p>Separate booking value, commission receivable, invoice raised and cash received.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="sales">
+ <div class="sectionhead"><div><h2>2. Sales team performance</h2><p>Lead ownership, follow-up discipline, SQL generation and conversion by salesperson.</p></div><span class="pill warn">Sample team roster</span></div>
+ <div class="panel"><div class="tablewrap"><table id="salesTable">
+ <thead><tr><th>Sales owner</th><th>Leads assigned</th><th>Contacted</th><th>Pending follow-up</th><th>SQLs</th><th>Visits completed</th><th>Bookings</th><th>SQL rate</th><th>Lead-to-booking</th><th>Avg. first response</th></tr></thead>
+ <tbody>
+ <tr data-city="Bengaluru"><td><strong>Riya Shah</strong></td><td>238</td><td>205</td><td>18</td><td>61</td><td>22</td><td>3</td><td>25.6%</td><td>1.26%</td><td>18 min</td></tr>
+ <tr data-city="Hyderabad"><td><strong>Aarav Mehta</strong></td><td>214</td><td>186</td><td>14</td><td>54</td><td>18</td><td>2</td><td>25.2%</td><td>0.93%</td><td>24 min</td></tr>
+ <tr data-city="Pune"><td><strong>Neha Iyer</strong></td><td>207</td><td>172</td><td>21</td><td>49</td><td>17</td><td>2</td><td>23.7%</td><td>0.97%</td><td>31 min</td></tr>
+ <tr data-city="Navi Mumbai"><td><strong>Kabir Rao</strong></td><td>196</td><td>163</td><td>16</td><td>43</td><td>14</td><td>2</td><td>21.9%</td><td>1.02%</td><td>27 min</td></tr>
+ <tr data-city="Bengaluru"><td><strong>Ananya Das</strong></td><td>205</td><td>177</td><td>12</td><td>46</td><td>13</td><td>2</td><td>22.4%</td><td>0.98%</td><td>16 min</td></tr>
+ <tr data-city="Hyderabad"><td><strong>Ishaan Kapoor</strong></td><td>188</td><td>171</td><td>9</td><td>33</td><td>10</td><td>1</td><td>17.6%</td><td>0.53%</td><td>42 min</td></tr>
+ </tbody></table></div><p class="subtle" style="margin:12px 0 0">Recommended operational fields: owner assigned at, first call time, last activity, next follow-up due, lead ageing, SQL date, visit date, booking date and lost reason.</p></div>
+ <div class="grid3" style="margin-top:12px">
+  <div class="panel"><h3>Follow-up control</h3><div class="funnelrow"><span>Follow-up due today</span><b>27</b></div><div class="funnelrow"><span>Overdue follow-ups</span><b>14</b></div><div class="funnelrow"><span>No activity in 7 days</span><b>19</b></div></div>
+  <div class="panel"><h3>Sales conversion</h3><div class="funnelrow"><span>Assigned → contacted</span><b>70.0%</b></div><div class="funnelrow"><span>Contacted → SQL</span><b>32.7%</b></div><div class="funnelrow"><span>SQL → booking</span><b>4.2%</b></div></div>
+  <div class="panel"><h3>Sales management alerts</h3><div class="insight"><b>Unworked leads</b><p>Escalate leads without first contact within the agreed SLA.</p></div><div class="insight"><b>Ageing SQLs</b><p>Review qualified buyers with no visit or next action booked.</p></div></div>
+ </div>
+</section>
+
+<section class="section" id="cities">
+ <div class="sectionhead"><div><h2>3. City-wise & project intelligence</h2><p>Compare market demand, lead quality, sales outcomes and project-level performance.</p></div></div>
+ <div class="citycards">
+  <div class="city" data-city="Bengaluru"><b>Bengaluru</b><span>Lead demand</span><strong>562</strong><span>132 SQL · 42 visits · 5 bookings</span></div>
+  <div class="city" data-city="Hyderabad"><b>Hyderabad</b><span>Lead demand</span><strong>248</strong><span>57 SQL · 18 visits · 3 bookings</span></div>
+  <div class="city" data-city="Pune"><b>Pune</b><span>Lead demand</span><strong>295</strong><span>63 SQL · 21 visits · 2 bookings</span></div>
+  <div class="city" data-city="Navi Mumbai"><b>Navi Mumbai</b><span>Lead demand</span><strong>143</strong><span>34 SQL · 13 visits · 2 bookings</span></div>
+ </div>
+ <div class="grid2" style="margin-top:12px">
+  <div class="panel"><h3>City scorecard</h3><div class="tablewrap"><table><thead><tr><th>City</th><th>Spend</th><th>Leads</th><th>SQLs</th><th>Cost / SQL</th><th>Visits</th><th>Bookings</th><th>Booking rate</th></tr></thead><tbody>
+  <tr data-city="Bengaluru"><td>Bengaluru</td><td>₹7.2L</td><td>562</td><td>132</td><td>₹5,455</td><td>42</td><td>5</td><td>0.89%</td></tr>
+  <tr data-city="Hyderabad"><td>Hyderabad</td><td>₹4.1L</td><td>248</td><td>57</td><td>₹7,193</td><td>18</td><td>3</td><td>1.21%</td></tr>
+  <tr data-city="Pune"><td>Pune</td><td>₹4.5L</td><td>295</td><td>63</td><td>₹7,143</td><td>21</td><td>2</td><td>0.68%</td></tr>
+  <tr data-city="Navi Mumbai"><td>Navi Mumbai</td><td>₹2.8L</td><td>143</td><td>34</td><td>₹8,235</td><td>13</td><td>2</td><td>1.40%</td></tr>
+  </tbody></table></div></div>
+  <div class="panel"><h3>Project performance</h3><div class="tablewrap"><table><thead><tr><th>Project</th><th>City</th><th>Leads</th><th>SQLs</th><th>Visits</th><th>Bookings</th></tr></thead><tbody>
+  <tr data-city="Bengaluru"><td>Lodha Sarjapur</td><td>Bengaluru</td><td>186</td><td>48</td><td>16</td><td>3</td></tr>
+  <tr data-city="Hyderabad"><td>Godrej Regal Pavilion</td><td>Hyderabad</td><td>174</td><td>39</td><td>14</td><td>2</td></tr>
+  <tr data-city="Pune"><td>Birla Evam</td><td>Pune</td><td>153</td><td>31</td><td>11</td><td>1</td></tr>
+  <tr data-city="Pune"><td>Hiranandani</td><td>Pune</td><td>142</td><td>32</td><td>13</td><td>1</td></tr>
+  <tr data-city="Navi Mumbai"><td>Godrej Eternal Palms</td><td>Navi Mumbai</td><td>118</td><td>27</td><td>9</td><td>1</td></tr>
+  <tr data-city="Bengaluru"><td>TVS Emrald</td><td>Bengaluru</td><td>166</td><td>37</td><td>12</td><td>1</td></tr>
+  <tr data-city="Navi Mumbai"><td>Godrej AeroPhase</td><td>Navi Mumbai</td><td>151</td><td>7</td><td>4</td><td>1</td></tr>
+  <tr data-city="Bengaluru"><td>Godrej MSR City</td><td>Bengaluru</td><td>158</td><td>10</td><td>3</td><td>1</td></tr>
+  </tbody></table></div></div>
+ </div>
+</section>
+
+<section class="section" id="attribution">
+ <div class="sectionhead"><div><h2>4. Campaign & lead attribution</h2><p>Marketing source performance must connect all the way to sales owner and downstream outcome.</p></div></div>
+ <div class="panel"><div class="tablewrap"><table><thead><tr><th>Channel / campaign</th><th>Spend</th><th>Leads</th><th>CPL</th><th>SQLs</th><th>Cost / SQL</th><th>Visits</th><th>Bookings</th><th>Assigned sales pool</th></tr></thead><tbody>
+ <tr><td><strong>Google Search · Project intent</strong></td><td>₹4.6L</td><td>228</td><td>₹2,018</td><td>78</td><td>₹5,897</td><td>31</td><td>5</td><td>City sales teams</td></tr>
+ <tr><td><strong>Google Search · Generic intent</strong></td><td>₹2.5L</td><td>162</td><td>₹1,543</td><td>40</td><td>₹6,250</td><td>12</td><td>1</td><td>City sales teams</td></tr>
+ <tr><td><strong>Meta · Lead generation</strong></td><td>₹4.2L</td><td>386</td><td>₹1,088</td><td>69</td><td>₹6,087</td><td>21</td><td>2</td><td>City sales teams</td></tr>
+ <tr><td><strong>Meta · Retargeting</strong></td><td>₹1.7L</td><td>124</td><td>₹1,371</td><td>22</td><td>₹7,727</td><td>8</td><td>1</td><td>City sales teams</td></tr>
+ <tr><td><strong>Property portals</strong></td><td>₹3.7L</td><td>260</td><td>₹1,423</td><td>58</td><td>₹6,379</td><td>17</td><td>2</td><td>City sales teams</td></tr>
+ <tr><td><strong>Referral / organic / events</strong></td><td>₹1.9L</td><td>88</td><td>₹2,159</td><td>19</td><td>₹10,000</td><td>5</td><td>1</td><td>City sales teams</td></tr>
+ </tbody></table></div><p class="subtle" style="margin-top:10px">A production attribution record should retain source, medium, campaign ID, campaign name, ad set, ad/creative, keyword/search term, landing page, UTM values, lead ID, owner and every subsequent stage timestamp.</p></div>
+</section>
+
+<section class="section" id="funnel">
+ <div class="sectionhead"><div><h2>5. Lead funnel & SQL quality</h2><p>Separate marketing-qualified leads from sales-qualified leads; store qualification criteria and rejection reasons.</p></div></div>
+ <div class="grid2">
+  <div class="panel"><h3>Stage movement</h3><div class="funnel">
+   <div class="funnelrow"><span>New leads</span><b>1,248 · 100%</b></div><div class="funnelrow"><span>Contacted</span><b>874 · 70.0%</b></div><div class="funnelrow"><span>MQL</span><b>402 · 32.2%</b></div><div class="funnelrow"><span>SQL</span><b>286 · 22.9%</b></div><div class="funnelrow"><span>Site visit completed</span><b>94 · 7.5%</b></div><div class="funnelrow"><span>Negotiation</span><b>31 · 2.5%</b></div><div class="funnelrow"><span>Booking</span><b>12 · 1.0%</b></div></div></div>
+  <div class="panel"><h3>SQL qualification checklist</h3>
+   <div class="insight"><b>Budget fit</b><p>Buyer budget aligns with the selected project's ticket size.</p></div>
+   <div class="insight"><b>Purchase intent & timeline</b><p>Intent and expected buying window are explicitly recorded.</p></div>
+   <div class="insight"><b>Project / configuration fit</b><p>Preferred city, project and unit configuration are captured.</p></div>
+   <div class="insight"><b>Next action agreed</b><p>Buyer has accepted a concrete next step, such as a call or site visit.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="reports">
+ <div class="sectionhead"><div><h2>6. Week-wise, month-wise & quarter-wise reports</h2><p>Period summaries should use event dates for each stage, not just the lead creation date.</p></div></div>
+ <div class="panel">
+  <div class="reporttabs"><button class="active" data-report="week">Week-wise</button><button data-report="month">Month-wise</button><button data-report="quarter">Quarter-wise</button></div>
+  <div class="tablewrap"><table><thead><tr><th>Period</th><th>Spend</th><th>Leads</th><th>MQL</th><th>SQL</th><th>Visits</th><th>Bookings</th><th>GTV</th><th>Commission earned</th><th>Cash collected</th><th>Cost / SQL</th></tr></thead><tbody id="reportRows"></tbody></table></div>
+  <p class="subtle" id="reportDescription" style="margin:11px 0 0">Weekly view · sample reporting periods.</p>
+ </div>
+</section>
+
+<section class="section" id="finance">
+ <div class="sectionhead"><div><h2>7. Financial & cash intelligence</h2><p>Track developer receivables separately from cash actually received.</p></div></div>
+ <div class="kpis">
+  <div class="kpi"><label>Booked GTV</label><strong>₹14.8 Cr</strong><small>Illustrative</small></div>
+  <div class="kpi"><label>Commission potential</label><strong>₹22.2L</strong><small>Estimated at agreement rate</small></div>
+  <div class="kpi"><label>Invoice raised</label><strong>₹16.4L</strong><small>Illustrative ledger</small></div>
+  <div class="kpi"><label>Cash collected</label><strong>₹11.2L</strong><small>Receipt ledger</small></div>
+  <div class="kpi"><label>Outstanding</label><strong>₹5.2L</strong><small>Invoice less receipts</small></div>
+  <div class="kpi"><label>Marketing spend</label><strong>₹18.6L</strong><small>Cost against collection</small></div>
+ </div>
+ <div class="panel" style="margin-top:12px"><h3>Commission collection register · sample</h3><div class="tablewrap"><table><thead><tr><th>Booking ref</th><th>Project</th><th>City</th><th>GTV</th><th>Commission %</th><th>Commission due</th><th>Invoice status</th><th>Cash received</th><th>Outstanding</th></tr></thead><tbody>
+ <tr><td>BK-1001</td><td>Lodha Sarjapur</td><td>Bengaluru</td><td>₹1.79 Cr</td><td>1.5%</td><td>₹2.69L</td><td><span class="pill good">Part paid</span></td><td>₹1.80L</td><td>₹0.89L</td></tr>
+ <tr><td>BK-1002</td><td>Godrej Regal Pavilion</td><td>Hyderabad</td><td>₹1.10 Cr</td><td>1.5%</td><td>₹1.65L</td><td><span class="pill warn">Invoiced</span></td><td>₹0</td><td>₹1.65L</td></tr>
+ <tr><td>BK-1003</td><td>Birla Evam</td><td>Pune</td><td>₹77L</td><td>1.5%</td><td>₹1.16L</td><td><span class="pill good">Paid</span></td><td>₹1.16L</td><td>₹0</td></tr>
+ </tbody></table></div></div>
+</section>
+
+<section class="section" id="leads">
+ <div class="sectionhead"><div><h2>8. Lead register & ownership</h2><p>Every lead should be traceable to its campaign, city, assigned owner and current next action.</p></div></div>
+ <div class="panel"><div class="tablewrap"><table id="leadTable"><thead><tr><th>Lead ID</th><th>Buyer</th><th>City</th><th>Project</th><th>Source / campaign</th><th>Sales owner</th><th>Stage</th><th>Last activity</th><th>Next action</th><th>Ageing</th></tr></thead><tbody>
+ <tr data-city="Bengaluru" data-owner="Riya Shah"><td>TCI-2401</td><td>Buyer 001</td><td>Bengaluru</td><td>Lodha Sarjapur</td><td>Google · Search</td><td>Riya Shah</td><td><span class="pill good">SQL</span></td><td>Call · Today</td><td>Site visit confirmation</td><td>2 days</td></tr>
+ <tr data-city="Hyderabad" data-owner="Aarav Mehta"><td>TCI-2402</td><td>Buyer 002</td><td>Hyderabad</td><td>Godrej Regal Pavilion</td><td>Meta · Lead Gen</td><td>Aarav Mehta</td><td><span class="pill warn">Contacted</span></td><td>WhatsApp · Yesterday</td><td>Budget discussion</td><td>4 days</td></tr>
+ <tr data-city="Pune" data-owner="Neha Iyer"><td>TCI-2403</td><td>Buyer 003</td><td>Pune</td><td>Birla Evam</td><td>Portal · Listing</td><td>Neha Iyer</td><td><span class="pill good">Visit done</span></td><td>Site visit · 18 Dec</td><td>Feedback & negotiation</td><td>6 days</td></tr>
+ <tr data-city="Navi Mumbai" data-owner="Kabir Rao"><td>TCI-2404</td><td>Buyer 004</td><td>Navi Mumbai</td><td>Godrej Eternal Palms</td><td>Google · Search</td><td>Kabir Rao</td><td><span class="pill bad">Follow-up overdue</span></td><td>Call · 15 Dec</td><td>Call back today</td><td>9 days</td></tr>
+ <tr data-city="Bengaluru" data-owner="Ananya Das"><td>TCI-2405</td><td>Buyer 005</td><td>Bengaluru</td><td>TVS Emrald</td><td>Meta · Retargeting</td><td>Ananya Das</td><td><span class="pill">New</span></td><td>Lead received · Today</td><td>First call pending</td><td>0 days</td></tr>
+ <tr data-city="Hyderabad" data-owner="Ishaan Kapoor"><td>TCI-2406</td><td>Buyer 006</td><td>Hyderabad</td><td>Godrej Regal Pavilion</td><td>Google · Search</td><td>Ishaan Kapoor</td><td><span class="pill warn">MQL</span></td><td>Call · 19 Dec</td><td>SQL validation</td><td>3 days</td></tr>
+ </tbody></table></div></div>
+</section>
+<div class="footer">Prototype only. Sales names, lead records, campaign metrics, city metrics, GTV, commission and cash amounts are synthetic and must not be used as actual company reporting. To make this a real operating dashboard, connect the CRM, ad platforms, sales activity capture, project master and commission/finance ledger, with role-based access and audit history.</div>
+</main>
+<script>
+const weekly=[
+['Week 49','₹1.9L','137','46','28','11','1','₹1.6 Cr','₹2.4L','₹1.2L','₹6,786'],
+['Week 50','₹2.1L','142','48','31','12','2','₹2.8 Cr','₹4.2L','₹2.1L','₹6,774'],
+['Week 51','₹2.2L','148','51','32','13','2','₹2.6 Cr','₹3.9L','₹2.0L','₹6,875'],
+['Week 52','₹2.3L','153','53','34','14','2','₹3.1 Cr','₹4.7L','₹2.4L','₹6,765']];
+const monthly=[
+['Sep 2026','₹7.4L','470','157','94','36','4','₹5.8 Cr','₹8.7L','₹4.4L','₹7,872'],
+['Oct 2026','₹7.2L','461','154','91','35','3','₹4.6 Cr','₹6.9L','₹3.5L','₹7,912'],
+['Nov 2026','₹7.8L','492','166','101','39','4','₹6.1 Cr','₹9.2L','₹4.6L','₹7,723'],
+['Dec 2026','₹8.1L','516','175','108','42','5','₹7.4 Cr','₹11.1L','₹5.6L','₹7,500']];
+const quarterly=[
+['Q1 FY27','₹18.2L','1,180','390','232','88','9','₹12.1 Cr','₹18.2L','₹9.1L','₹7,845'],
+['Q2 FY27','₹20.1L','1,264','423','256','101','10','₹14.8 Cr','₹22.2L','₹11.1L','₹7,852'],
+['Q3 FY27','₹23.1L','1,469','495','300','116','12','₹18.1 Cr','₹27.2L','₹13.6L','₹7,700'],
+['Q4 FY27','₹24.0L','1,520','514','315','123','13','₹19.4 Cr','₹29.1L','₹14.6L','₹7,619']];
+function renderReport(k){
+ const rows=k==='week'?weekly:k==='month'?monthly:quarterly;
+ document.getElementById('reportRows').innerHTML=rows.map(r=>'<tr>'+r.map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('');
+ document.getElementById('reportDescription').textContent=(k==='week'?'Weekly':k==='month'?'Monthly':'Quarterly')+' view · illustrative reporting periods. Production version will aggregate source records using each event timestamp.';
+ document.querySelectorAll('[data-report]').forEach(b=>b.classList.toggle('active',b.dataset.report===k));
+}
+document.querySelectorAll('[data-report]').forEach(b=>b.addEventListener('click',()=>renderReport(b.dataset.report)));
+renderReport('week');
+const cityFilter=document.getElementById('globalCity'), ownerFilter=document.getElementById('globalOwner');
+function applyFilters(){
+ const city=cityFilter.value, owner=ownerFilter.value;
+ document.querySelectorAll('#salesTable tbody tr,#leadTable tbody tr,#cities tbody tr,.citycards .city').forEach(row=>{
+  const cityOk=city==='all'||row.dataset.city===city;
+  const ownerOk=!row.dataset.owner||owner==='all'||row.dataset.owner===owner;
+  row.style.display=cityOk&&ownerOk?'':'none';
+ });
+}
+cityFilter.addEventListener('change',applyFilters);ownerFilter.addEventListener('change',applyFilters);
+document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>{document.querySelectorAll('nav a').forEach(n=>n.classList.remove('active'));a.classList.add('active')}));
+</script>
+</body></html>
