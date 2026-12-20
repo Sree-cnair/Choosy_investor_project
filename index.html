@@ -33,7 +33,7 @@ main{max-width:1600px;margin:auto;padding:22px clamp(14px,3vw,34px) 50px}
 <header class="top">
  <div class="toprow"><div class="brand"><h1>The Choosy Investor</h1><p>Master marketing, sales & revenue intelligence</p></div><span class="demo">DEMO DATA · NOT LIVE CRM</span></div>
  <nav aria-label="Dashboard sections">
-  <a href="#overview" class="active">Overview</a><a href="#sales">Sales Team</a><a href="#cities">City & Projects</a><a href="#attribution">Campaigns</a><a href="#funnel">SQL Funnel</a><a href="#reports">Period Reports</a><a href="#finance">Financials</a><a href="#leads">Lead Register</a><a href="#decisions">CEO Decision Centre</a>
+  <a href="#overview" class="active">Overview</a><a href="#sales">Sales Management</a><a href="#cities">City & Project Detail</a><a href="#attribution">Campaign Detail</a><a href="#funnel">SQL Quality</a><a href="#reports">Period Reports</a><a href="#finance">Collections</a><a href="#leads">Lead 360</a><a href="#decisions">CEO Decisions</a>
  </nav>
 </header>
 <main>
@@ -52,12 +52,15 @@ main{max-width:1600px;margin:auto;padding:22px clamp(14px,3vw,34px) 50px}
   <div class="kpi"><label>Cash collected</label><strong>₹11.2L</strong><small>Demo collection ledger</small></div>
  </div>
  <div class="grid2" style="margin-top:12px">
-  <div class="panel"><h3>Acquisition channel spend</h3><div class="barlist">
+  <div class="panel"><h3>Acquisition channel spend · overview</h3><div class="barlist">
    <div class="barrow"><span>Google Ads</span><div class="track"><div class="fill" style="width:38%"></div></div><b>₹7.1L</b></div>
    <div class="barrow"><span>Meta Ads</span><div class="track"><div class="fill blue" style="width:32%"></div></div><b>₹5.9L</b></div>
    <div class="barrow"><span>Portals</span><div class="track"><div class="fill gold" style="width:20%"></div></div><b>₹3.7L</b></div>
    <div class="barrow"><span>Other</span><div class="track"><div class="fill red" style="width:10%"></div></div><b>₹1.9L</b></div>
   </div></div>
+  <div class="panel"><h3>City snapshot · overview</h3><div class="tablewrap"><table><thead><tr><th>City</th><th>Leads</th><th>SQLs</th><th>Visits</th><th>Bookings</th></tr></thead><tbody>
+   <tr><td>Bengaluru</td><td>562</td><td>132</td><td>42</td><td>5</td></tr><tr><td>Hyderabad</td><td>248</td><td>57</td><td>18</td><td>3</td></tr><tr><td>Pune</td><td>295</td><td>63</td><td>21</td><td>2</td></tr><tr><td>Navi Mumbai</td><td>143</td><td>34</td><td>13</td><td>2</td></tr>
+  </tbody></table></div><p class="subtle">Open City & Project Detail for project, spend, conversion and salesperson breakdowns.</p></div>
  </div>
 </section>
 
@@ -74,7 +77,7 @@ main{max-width:1600px;margin:auto;padding:22px clamp(14px,3vw,34px) 50px}
  <tr data-city="Hyderabad"><td><strong>Ishaan Kapoor</strong></td><td>188</td><td>171</td><td>9</td><td>33</td><td>10</td><td>1</td><td>17.6%</td><td>0.53%</td><td>42 min</td></tr>
  </tbody></table></div><p class="subtle" style="margin:12px 0 0">Recommended operational fields: owner assigned at, first call time, last activity, next follow-up due, lead ageing, SQL date, visit date, booking date and lost reason.</p></div>
  <div class="grid3" style="margin-top:12px">
-  <div class="panel"><h3>Follow-up control</h3><div class="funnelrow"><span>Follow-up due today</span><b>27</b></div><div class="funnelrow"><span>Overdue follow-ups</span><b>14</b></div><div class="funnelrow"><span>No activity in 7 days</span><b>19</b></div></div>
+  <div class="panel"><h3>Follow-up control · summary</h3><div class="funnelrow"><span>Follow-up due today</span><b>27</b></div><div class="funnelrow"><span>Overdue follow-ups</span><b>14</b></div><div class="funnelrow"><span>No activity in 7 days</span><b>19</b></div></div>
   <div class="panel"><h3>Sales conversion</h3><div class="funnelrow"><span>Assigned → contacted</span><b>70.0%</b></div><div class="funnelrow"><span>Contacted → SQL</span><b>32.7%</b></div><div class="funnelrow"><span>SQL → booking</span><b>4.2%</b></div></div>
   <div class="panel"><h3>Sales management alerts · detail</h3>
    <div class="insight"><b>Unworked leads by owner</b><p>List each lead with no first contact, owner, received time, SLA breach duration and escalation status.</p></div>
@@ -84,6 +87,13 @@ main{max-width:1600px;margin:auto;padding:22px clamp(14px,3vw,34px) 50px}
    <div class="insight"><b>Owner workload & conversion gaps</b><p>Compare active lead load, response SLA, SQL rate, visit rate and booking rate by salesperson.</p></div>
   </div>
  </div>
+ <div class="panel" style="margin-top:12px"><h3>Sales follow-up & ageing queue · detailed records</h3><div class="tablewrap"><table><thead><tr><th>Lead ID</th><th>Buyer</th><th>Assigned owner</th><th>City / project</th><th>Current stage</th><th>Last contact</th><th>Next follow-up due</th><th>Ageing</th><th>Escalation</th></tr></thead><tbody>
+ <tr><td>TCI-2404</td><td>Buyer 004</td><td>Kabir Rao</td><td>Navi Mumbai · Eternal Palms</td><td>Follow-up overdue</td><td>15 Dec</td><td>Today</td><td>9 days</td><td><span class="pill bad">Overdue</span></td></tr>
+ <tr><td>TCI-2411</td><td>Buyer 011</td><td>Riya Shah</td><td>Bengaluru · Lodha Sarjapur</td><td>SQL</td><td>17 Dec</td><td>19 Dec</td><td>7 days</td><td><span class="pill warn">Escalate</span></td></tr>
+ <tr><td>TCI-2418</td><td>Buyer 018</td><td>Neha Iyer</td><td>Pune · Birla Evam</td><td>Visit completed</td><td>18 Dec</td><td>21 Dec</td><td>5 days</td><td><span class="pill warn">Feedback due</span></td></tr>
+ <tr><td>TCI-2422</td><td>Buyer 022</td><td>Ishaan Kapoor</td><td>Hyderabad · Regal Pavilion</td><td>New</td><td>Not contacted</td><td>20 Dec</td><td>0 days</td><td><span class="pill bad">First call pending</span></td></tr>
+ <tr><td>TCI-2430</td><td>Buyer 030</td><td>Ananya Das</td><td>Bengaluru · TVS Emrald</td><td>MQL</td><td>19 Dec</td><td>22 Dec</td><td>3 days</td><td><span class="pill good">On track</span></td></tr>
+ </tbody></table></div><p class="subtle">Production drilldown should allow filtering by owner, city, lead stage, overdue status and ageing bucket, with click-through to the full lead activity history.</p></div>
 </section>
 
 <section class="section" id="cities">
@@ -112,6 +122,16 @@ main{max-width:1600px;margin:auto;padding:22px clamp(14px,3vw,34px) 50px}
   <tr data-city="Bengaluru"><td>Godrej MSR City</td><td>Bengaluru</td><td>158</td><td>10</td><td>3</td><td>1</td></tr>
   </tbody></table></div></div>
  </div>
+ <div class="panel" style="margin-top:12px"><h3>Project-level commercial & demand detail</h3><div class="tablewrap"><table><thead><tr><th>Project</th><th>City</th><th>Indicative ticket</th><th>Leads</th><th>SQLs</th><th>SQL rate</th><th>Visits</th><th>Bookings</th><th>Spend allocation</th><th>Cost / SQL</th></tr></thead><tbody>
+ <tr><td>Lodha Sarjapur</td><td>Bengaluru</td><td>₹1.79 Cr</td><td>186</td><td>48</td><td>25.8%</td><td>16</td><td>3</td><td>₹2.4L</td><td>₹5,000</td></tr>
+ <tr><td>Godrej Regal Pavilion</td><td>Hyderabad</td><td>₹1.10 Cr</td><td>174</td><td>39</td><td>22.4%</td><td>14</td><td>2</td><td>₹2.1L</td><td>₹5,385</td></tr>
+ <tr><td>Birla Evam</td><td>Pune</td><td>₹77L</td><td>153</td><td>31</td><td>20.3%</td><td>11</td><td>1</td><td>₹1.8L</td><td>₹5,806</td></tr>
+ <tr><td>Hiranandani</td><td>Pune</td><td>₹54.99L</td><td>142</td><td>32</td><td>22.5%</td><td>13</td><td>1</td><td>₹1.7L</td><td>₹5,313</td></tr>
+ <tr><td>Godrej Eternal Palms</td><td>Navi Mumbai</td><td>₹2.99 Cr</td><td>118</td><td>27</td><td>22.9%</td><td>9</td><td>1</td><td>₹1.3L</td><td>₹4,815</td></tr>
+ <tr><td>TVS Emrald</td><td>Bengaluru</td><td>₹1.32 Cr</td><td>166</td><td>37</td><td>22.3%</td><td>12</td><td>1</td><td>₹2.0L</td><td>₹5,405</td></tr>
+ <tr><td>Godrej AeroPhase</td><td>Navi Mumbai</td><td>₹1.19 Cr</td><td>151</td><td>7</td><td>4.6%</td><td>4</td><td>1</td><td>₹1.5L</td><td>₹21,429</td></tr>
+ <tr><td>Godrej MSR City</td><td>Bengaluru</td><td>₹1.30 Cr</td><td>158</td><td>10</td><td>6.3%</td><td>3</td><td>1</td><td>₹1.5L</td><td>₹15,000</td></tr>
+ </tbody></table></div></div>
 </section>
 
 <section class="section" id="attribution">
@@ -124,6 +144,12 @@ main{max-width:1600px;margin:auto;padding:22px clamp(14px,3vw,34px) 50px}
  <tr><td><strong>Property portals</strong></td><td>₹3.7L</td><td>260</td><td>₹1,423</td><td>58</td><td>₹6,379</td><td>17</td><td>2</td><td>City sales teams</td></tr>
  <tr><td><strong>Referral / organic / events</strong></td><td>₹1.9L</td><td>88</td><td>₹2,159</td><td>19</td><td>₹10,000</td><td>5</td><td>1</td><td>City sales teams</td></tr>
  </tbody></table></div><p class="subtle" style="margin-top:10px">A production attribution record should retain source, medium, campaign ID, campaign name, ad set, ad/creative, keyword/search term, landing page, UTM values, lead ID, owner and every subsequent stage timestamp.</p></div>
+ <div class="panel" style="margin-top:12px"><h3>Campaign hierarchy · detailed attribution</h3><div class="tablewrap"><table><thead><tr><th>Platform</th><th>Campaign</th><th>Ad set / audience</th><th>Ad / creative</th><th>Keyword / targeting</th><th>Leads</th><th>SQLs</th><th>Visits</th><th>Bookings</th><th>Owner allocation</th></tr></thead><tbody>
+ <tr><td>Google</td><td>Search · Bengaluru · Lodha</td><td>High-intent property buyers</td><td>Search RSA · Variant A</td><td>Lodha Sarjapur price</td><td>76</td><td>24</td><td>9</td><td>2</td><td>Bengaluru team</td></tr>
+ <tr><td>Google</td><td>Search · Hyderabad · Godrej</td><td>Project intent</td><td>Search RSA · Variant B</td><td>Godrej Regal Pavilion</td><td>61</td><td>21</td><td>8</td><td>1</td><td>Hyderabad team</td></tr>
+ <tr><td>Meta</td><td>Lead Gen · Pune</td><td>Lookalike · site visitors</td><td>Carousel · 3 BHK</td><td>Interest + location</td><td>94</td><td>19</td><td>7</td><td>1</td><td>Pune team</td></tr>
+ <tr><td>Meta</td><td>Retargeting · All cities</td><td>Website visitors · 30 days</td><td>Project video</td><td>Retargeting pool</td><td>124</td><td>22</td><td>8</td><td>1</td><td>City sales teams</td></tr>
+ </tbody></table></div><p class="subtle">Illustrative hierarchy only. Actual ad set IDs, creative IDs, keyword/search terms and click identifiers must be imported from ad platforms and stored against each lead.</p></div>
 </section>
 
 <section class="section" id="funnel">
@@ -138,6 +164,13 @@ main{max-width:1600px;margin:auto;padding:22px clamp(14px,3vw,34px) 50px}
    <div class="insight"><b>Next action agreed</b><p>Buyer has accepted a concrete next step, such as a call or site visit.</p></div>
   </div>
  </div>
+ <div class="panel" style="margin-top:12px"><h3>SQL rejection & disqualification analysis</h3><div class="tablewrap"><table><thead><tr><th>Reason</th><th>Count</th><th>Share of non-SQL MQLs</th><th>Likely action</th><th>Review owner</th></tr></thead><tbody>
+ <tr><td>Budget mismatch</td><td>38</td><td>32%</td><td>Improve budget capture and project routing</td><td>Sales manager</td></tr>
+ <tr><td>Timeline beyond 12 months</td><td>26</td><td>22%</td><td>Move to nurture follow-up</td><td>CRM / marketing</td></tr>
+ <tr><td>Invalid / unreachable contact</td><td>21</td><td>18%</td><td>Audit source and form validation</td><td>Marketing ops</td></tr>
+ <tr><td>Project / location mismatch</td><td>19</td><td>16%</td><td>Refine campaign targeting and routing</td><td>Campaign owner</td></tr>
+ <tr><td>Low / unclear intent</td><td>14</td><td>12%</td><td>Review qualification questions</td><td>Sales manager</td></tr>
+ </tbody></table></div></div>
 </section>
 
 <section class="section" id="reports">
