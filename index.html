@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b1422"><title>The Choosy Investor | Performance Marketing Dashboard</title>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b1422"><title>The Choosy Investor | Performance Marketing Plan & Performance Dashboard</title>
 <style>
 :root{--bg:#0a1220;--surface:#111e30;--surface2:#17283d;--line:#293e57;--text:#edf3fb;--muted:#96a9c0;--teal:#53c8b7;--blue:#8ab6ff;--gold:#efbd70;--red:#f18a8a;--green:#8ed5a9;--purple:#c1a4ff}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:14px/1.5 Inter,system-ui,-apple-system,Segoe UI,sans-serif}button,input,select{font:inherit}.shell{display:grid;grid-template-columns:245px 1fr;min-height:100vh}.side{background:#0d1929;border-right:1px solid var(--line);padding:22px 14px;position:sticky;top:0;height:100vh;overflow:auto}.logo{padding:0 10px 22px}.logo b{font-size:17px;display:block}.logo span{font-size:11px;color:var(--muted)}.demo{display:inline-block;margin-top:10px;border:1px solid #715b34;color:#f1d6a3;background:#2c271d;border-radius:20px;padding:3px 8px;font-size:9px;font-weight:800;letter-spacing:.08em}.navgroup{margin:16px 0}.navgroup label{display:block;color:#6f849d;text-transform:uppercase;letter-spacing:.12em;font-size:9px;padding:0 11px 7px}.navbtn{width:100%;display:flex;gap:10px;align-items:center;text-align:left;border:0;background:transparent;color:#b5c4d7;padding:10px 11px;border-radius:8px;cursor:pointer;font-size:12px}.navbtn:hover,.navbtn.active{background:#1b354b;color:white}.navbtn .ico{width:19px;text-align:center;color:var(--teal)}.main{min-width:0}.top{position:sticky;top:0;z-index:5;background:#0d1929ed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding:14px 25px}.toprow{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}.top h1{font-size:16px;margin:0}.top p{font-size:11px;color:var(--muted);margin:2px 0 0}.filters{display:flex;gap:8px;flex-wrap:wrap}.filters select,.filters input,.search{background:var(--surface2);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-size:11px}.content{max-width:1600px;margin:auto;padding:24px 25px 55px}.page{display:none}.page.active{display:block}.pagehead{display:flex;justify-content:space-between;align-items:flex-end;gap:14px;flex-wrap:wrap;margin-bottom:17px}.eyebrow{font-size:10px;color:var(--teal);font-weight:800;letter-spacing:.13em;text-transform:uppercase}.pagehead h2{font-size:23px;margin:3px 0}.pagehead p{color:var(--muted);font-size:12px;margin:0}.stamp{font-size:10px;color:#f1d6a3;border:1px solid #715b34;background:#2c271d;border-radius:20px;padding:5px 9px}.notice{padding:11px 13px;border:1px solid #715b34;background:#28251f;color:#f0d7a8;border-radius:10px;font-size:11px;margin-bottom:16px}.grid{display:grid;gap:12px}.g2{grid-template-columns:repeat(2,minmax(0,1fr))}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.g4{grid-template-columns:repeat(4,minmax(0,1fr))}.kpis{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}.card,.kpi{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:15px;min-width:0}.kpi label{color:var(--muted);font-size:10px}.kpi strong{display:block;font-size:22px;margin:6px 0 1px}.kpi small{font-size:10px;color:var(--teal)}.card h3{font-size:13px;margin:0 0 12px}.muted{color:var(--muted);font-size:11px}.section{margin-top:20px}.sectionhead{display:flex;justify-content:space-between;align-items:end;gap:10px;margin-bottom:10px}.sectionhead h3{font-size:15px;margin:0}.sectionhead p{font-size:11px;color:var(--muted);margin:3px 0 0}.tablewrap{overflow:auto}table{width:100%;border-collapse:collapse;min-width:650px}th,td{padding:10px 9px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap;font-size:11px}th{font-size:9px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;font-weight:700}td strong{font-weight:700}.tag{display:inline-block;border-radius:20px;padding:3px 7px;font-size:9px;background:#243c54;color:#bdd9ef}.tag.good{background:#173d38;color:#9ce5d8}.tag.warn{background:#45361f;color:#f1d092}.tag.bad{background:#472b32;color:#f2a4a4}.tag.purple{background:#352c4d;color:#d3c2ff}.action{border:1px solid var(--line);background:#1a3047;color:#dce9f7;padding:6px 9px;border-radius:7px;cursor:pointer;font-size:10px}.action:hover{border-color:var(--teal)}.bars{display:grid;gap:12px}.barrow{display:grid;grid-template-columns:110px 1fr 65px;gap:9px;align-items:center;font-size:11px}.track{height:8px;border-radius:20px;background:#26394f;overflow:hidden}.fill{height:100%;background:var(--teal);border-radius:20px}.fill.blue{background:var(--blue)}.fill.gold{background:var(--gold)}.fill.purple{background:var(--purple)}.metricline{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--line);font-size:11px}.metricline:last-child{border:0}.metricline b{font-size:12px}.callout{border-left:3px solid var(--teal);padding:2px 0 2px 11px;margin:11px 0}.callout b{font-size:11px}.callout p{font-size:10px;color:var(--muted);margin:3px 0}.citygrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.citycard{background:var(--surface2);border:1px solid var(--line);border-radius:10px;padding:13px;cursor:pointer}.citycard b{font-size:13px}.citycard strong{display:block;font-size:21px;margin:4px 0}.citycard span{color:var(--muted);font-size:10px}.pillrow{display:flex;gap:6px;flex-wrap:wrap}.pillbtn{border:1px solid var(--line);background:var(--surface2);color:#c7d6e7;padding:7px 10px;border-radius:7px;font-size:10px;cursor:pointer}.pillbtn.active{border-color:var(--teal);background:#1a4144;color:white}.empty{padding:20px;color:var(--muted);text-align:center}.modalback{display:none;position:fixed;inset:0;background:#0009;z-index:20;align-items:center;justify-content:center;padding:18px}.modalback.open{display:flex}.modal{width:min(850px,100%);max-height:90vh;overflow:auto;background:#101e30;border:1px solid var(--line);border-radius:14px;padding:20px}.modalhead{display:flex;justify-content:space-between;gap:10px;align-items:start}.modalhead h2{font-size:18px;margin:0}.close{background:transparent;color:white;border:0;font-size:23px;cursor:pointer}.timeline{border-left:1px solid #3b5a72;margin:12px 0 0 5px;padding-left:16px}.event{position:relative;margin:12px 0}.event:before{content:'';position:absolute;left:-21px;top:5px;width:8px;height:8px;background:var(--teal);border-radius:50%}.event b{font-size:11px}.event p{font-size:10px;color:var(--muted);margin:2px 0}.quality{display:flex;align-items:center;gap:9px}.quality .dot{width:8px;height:8px;border-radius:50%;background:var(--gold)}.footer{border-top:1px solid var(--line);margin-top:25px;padding-top:13px;color:#71869e;font-size:10px}
@@ -52,17 +52,21 @@ th,td{border-bottom:1px solid #e7ebef}
 #page-overview .grid.g2.section{grid-template-columns:minmax(0,1fr)}
 @media(max-width:1150px){.kpis{grid-template-columns:repeat(3,minmax(0,1fr))}.shell{grid-template-columns:195px 1fr}}
 @media(max-width:780px){.shell{display:block}.side{position:relative;height:auto;border-bottom:1px solid var(--line)}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.top{padding:12px}.content{padding:16px 13px}}
+
+#page-decisions,#page-sales,#page-market,#page-revenue{display:none!important}
+.pagehead h2{letter-spacing:-.02em}
+.kpi{box-shadow:none}
 </style></head>
 <body><div class="shell">
 <aside class="side">
  <div class="logo"><b>The Choosy Investor</b><span>Performance marketing intelligence workspace</span><div class="demo">SYNTHETIC DEMO DATA</div></div>
- <div class="navgroup"><label>Performance</label>
-  <button class="navbtn active" data-page="overview"><span class="ico">◈</span>Performance Overview</button>
-  <button class="navbtn" data-page="marketing"><span class="ico">↗</span>Campaign Intelligence</button>
-  <button class="navbtn" data-page="leads"><span class="ico">☷</span>Lead Quality & Attribution</button>
-  <button class="navbtn" data-page="reports"><span class="ico">▤</span>Performance Reports</button>
+ <div class="navgroup"><label>MEDIA PLAN</label>
+  <button class="navbtn active" data-page="overview"><span class="ico">◈</span>Overview</button>
+  <button class="navbtn" data-page="marketing"><span class="ico">↗</span>Project & Campaign Plan</button>
+  <button class="navbtn" data-page="leads"><span class="ico">☷</span>Lead Quality & Outcomes</button>
+  <button class="navbtn" data-page="reports"><span class="ico">▤</span>KPIs & Optimisation</button>
+  <button class="navbtn" data-page="admin"><span class="ico">⚙</span>Tracking & Measurement</button>
  </div>
- <div class="navgroup"><label>Measurement</label><button class="navbtn" data-page="admin"><span class="ico">⚙</span>Measurement & Data Quality</button></div>
 </aside>
 <div class="main">
 <header class="top"><div class="toprow"><div><h1 id="topTitle">Performance Overview</h1><p>Paid media performance · lead quality · conversion efficiency</p></div><div class="filters"><select id="period"><option value="90">Last 90 days</option><option value="30">Last 30 days</option><option value="mtd">Month to date</option><option value="qtd">Quarter to date</option><option value="fy">Financial year</option></select><select id="cityFilter"><option value="all">All cities</option><option>Bengaluru</option><option>Hyderabad</option><option>Pune</option><option>Navi Mumbai</option></select></div></div></header>
@@ -70,18 +74,23 @@ th,td{border-bottom:1px solid #e7ebef}
 <div class="notice"><b>Prototype data notice:</b> All buyer records, salespeople, campaign metrics, activity history, bookings, commission and collections in this version are synthetic examples. This is an interactive front-end prototype using synthetic records, not connected ad accounts, analytics or CRM data. Do not use its figures for business decisions.</div>
 
 <section class="page active" id="page-overview">
- <div class="pagehead"><div><div class="eyebrow">Executive cockpit</div><h2>Performance marketing at a glance</h2><p>A performance-led view of spend efficiency, lead quality and downstream conversion.</p></div><span class="stamp">Synthetic demo · not live</span></div>
- <div class="kpis" id="overviewKpis"></div>
+ <div class="pagehead"><div><div class="eyebrow">THE CHOOSY INVESTOR · PAID MEDIA</div><h2>Performance Marketing Overview</h2><p>Two projects. Two distinct audiences. One view of budget deployment and lead-to-booking performance.</p></div><span class="stamp">Media plan baseline · actuals pending</span></div>
  <div class="grid g2 section">
-  <div class="card"><h3>Media spend by channel</h3><div id="overviewChannels" class="bars"></div><p class="muted">Drill into campaign, ad set, ad, keyword and creative-level performance.</p></div>
-  <div class="card"><h3>City performance snapshot</h3><div class="tablewrap"><table><thead><tr><th>City</th><th>Leads</th><th>SQL</th><th>Visits</th><th>Bookings</th><th>Cost / SQL</th></tr></thead><tbody id="overviewCities"></tbody></table></div><p class="muted">Open City & Projects for project and micro-market analysis.</p></div>
+  <div class="card"><h3>Godrej Golf Crest · Panvel</h3><div class="metricline"><span>Starting price</span><b>₹3.09 Cr</b></div><div class="metricline"><span>Buyer segment</span><b>Luxury buyers & investors</b></div><div class="metricline"><span>Audience</span><b>Age 35–60 · ₹50L–₹1Cr+ income</b></div><div class="metricline"><span>Media mix</span><b>Meta 40% · Google 60%</b></div><p class="muted">Mumbai, Navi Mumbai, Thane and Panvel. Focus on premium intent, lifestyle and long-term ownership.</p></div>
+  <div class="card"><h3>Brigade Granada · Whitefield</h3><div class="metricline"><span>Starting price</span><b>₹1.45 Cr</b></div><div class="metricline"><span>Buyer segment</span><b>Professionals, families & investors</b></div><div class="metricline"><span>Audience</span><b>Age 28–50 · ₹25L–₹55L+ income</b></div><div class="metricline"><span>Media mix</span><b>Meta 60% · Google 40%</b></div><p class="muted">Whitefield, KR Puram, Hoodi, Mahadevapura and Varthur. Focus on connectivity, space and community living.</p></div>
+ </div>
+ <div class="card section"><h3>Planned channel allocation</h3><p class="muted">Project-level percentages from the approved media strategy. Absolute budgets are not specified in the supplied slides.</p>
+  <div class="tablewrap"><table><thead><tr><th>Project</th><th>Meta Ads</th><th>Google Ads</th><th>Primary role</th></tr></thead><tbody>
+   <tr><td><b>Godrej Golf Crest</b></td><td>40%</td><td>60%</td><td>Google captures premium active search; Meta builds luxury interest and remarketing pools.</td></tr>
+   <tr><td><b>Brigade Granada</b></td><td>60%</td><td>40%</td><td>Meta builds demand among working professionals and families; Google captures active Whitefield demand.</td></tr>
+  </tbody></table></div>
  </div>
  <div class="grid g3 section">
-  <div class="card"><h3>Funnel health</h3><div id="overviewFunnel"></div></div>
-  <div class="card"><h3>Downstream conversion</h3><div id="overviewCash"></div></div>
-  <div class="card"><h3>Management exceptions</h3><div id="overviewExceptions"></div><p class="muted">Exception queues and responsible owners live in detailed pages.</p></div>
+  <div class="card"><h3>Acquisition</h3><p class="muted">Spend, impressions, reach, clicks, CTR, CPC, CPM and platform leads.</p></div>
+  <div class="card"><h3>Lead quality</h3><p class="muted">Unique leads, qualified lead rate, cost per qualified lead and rejection reasons.</p></div>
+  <div class="card"><h3>Business outcomes</h3><p class="muted">Completed site visits, booking conversion and media CAC.</p></div>
  </div>
- <div class="footer">CEO overview intentionally stays concise. Click into each intelligence area to investigate the underlying records.</div>
+ <div class="notice section">No live platform or CRM data is connected yet. Performance metrics will remain blank until verified campaign, spend and lead outcome data is loaded.</div>
 </section>
 
 <section class="page" id="page-decisions">
@@ -100,23 +109,28 @@ th,td{border-bottom:1px solid #e7ebef}
 </section>
 
 <section class="page" id="page-marketing">
- <div class="pagehead"><div><div class="eyebrow">Acquisition performance</div><h2>Campaign Intelligence</h2><p>Trace investment from platform and campaign through lead quality, site visits and bookings.</p></div></div>
- <div class="kpis" id="marketingKpis"></div>
- <div class="card section"><h3>KPIs and optimisation rules</h3>
-  <div class="grid g3">
-   <div><b>Cost per lead (CPL)</b><p class="muted">Media spend ÷ unique attributed leads. Optimise only after checking lead validity and duplication.</p></div>
-   <div><b>Qualified lead rate</b><p class="muted">Qualified leads (SQLs) ÷ unique attributed leads. Improve targeting, intent and lead-form qualification.</p></div>
-   <div><b>Cost per qualified lead</b><p class="muted">Media spend ÷ qualified leads. Use this alongside SQL volume and acceptance criteria.</p></div>
-   <div><b>Cost per site visit</b><p class="muted">Media spend ÷ completed site visits. Scheduled or cancelled visits must not count as completed visits.</p></div>
-   <div><b>Booking conversion rate</b><p class="muted">Confirmed bookings ÷ completed site visits. Cancelled bookings should be excluded.</p></div>
-   <div><b>Customer acquisition cost</b><p class="muted">Media CAC shown here = media spend ÷ confirmed bookings. Fully loaded CAC requires sales and other acquisition costs, which are not currently connected.</p></div>
-  </div>
-  <p class="muted">Optimisation sequence: validate tracking → review CPL → review qualified lead rate → shift budget using cost per qualified lead → check completed visits → evaluate booking conversion and media CAC.</p>
- </div>
- <div class="grid g2 section"><div class="card"><h3>Spend by channel</h3><div id="marketingBars" class="bars"></div></div><div class="card"><h3>Attribution completeness</h3><div id="attributionHealth"></div></div></div>
- <div class="card section"><div class="sectionhead"><div><h3>Campaign performance scorecard</h3><p>Compare acquisition efficiency with downstream business outcomes.</p></div><button class="action" id="clearCampaign">Clear campaign selection</button></div><div class="tablewrap"><table><thead><tr><th>Campaign</th><th>Platform</th><th>City</th><th>Spend</th><th>Leads</th><th>CPL</th><th>SQL</th><th>Cost / SQL</th><th>Visits</th><th>Bookings</th><th>Actions</th></tr></thead><tbody id="campaignRows"></tbody></table></div></div>
- <div class="card section"><h3>Campaign hierarchy & tracking fields</h3><div class="tablewrap"><table><thead><tr><th>Platform</th><th>Campaign ID</th><th>Campaign</th><th>Ad set / audience</th><th>Ad / creative</th><th>Keyword / targeting</th><th>Landing page</th><th>UTM campaign</th><th>Leads</th><th>SQL</th></tr></thead><tbody id="hierarchyRows"></tbody></table></div><p class="muted">Real implementation must import platform IDs and click identifiers rather than rely on campaign-name matching.</p></div>
- <div class="card section"><h3>Lead attribution pathways</h3><div class="grid g3"><div><b>First touch</b><p class="muted">Original acquisition source retained permanently.</p></div><div><b>Last touch</b><p class="muted">Most recent attributable marketing interaction before conversion.</p></div><div><b>Multi-touch</b><p class="muted">Assisted interactions and attribution model clearly identified.</p></div></div></div>
+ <div class="pagehead"><div><div class="eyebrow">EXECUTION PLAN</div><h2>Project & Campaign Plan</h2><p>Campaign structure, audience, channel role, targeting and landing-page requirements from the media strategy.</p></div></div>
+ <div class="card"><h3>Meta Ads</h3><div class="grid g2">
+  <div><b>Campaign objective</b><p class="muted">Lead generation through website conversion campaigns and instant forms. Website leads receive more budget; instant forms are tested at a lower budget.</p><b>Formats</b><p class="muted">Videos, static images and carousels.</p><b>Audience approach</b><p class="muted">Broad geographic targeting with relevant audience suggestions around real estate investment, luxury properties and project-specific interests.</p></div>
+  <div><b>Campaign groups</b><ul><li>Website lead generation</li><li>Instant form lead generation</li><li>Remarketing: website visitors from 7, 30 and 60 days</li></ul><b>Destination</b><p class="muted">Project-specific landing pages with clear CTAs and higher-intent forms covering property preference and purchase timeline.</p></div>
+ </div></div>
+ <div class="card section"><h3>Google Ads</h3><div class="grid g2">
+  <div><b>Campaign structure</b><ul><li>Search campaigns with lead objective</li><li>Separate brand and non-brand campaigns</li><li>Project- and location-based ad groups</li><li>Exact and phrase match keywords initially</li><li>Responsive Search Ads</li><li>Maximise Conversions bidding; move to tCPA when sufficient conversion data supports it</li></ul></div>
+  <div><b>Keyword themes</b><p><b>Godrej Golf Crest</b></p><ul><li>Brand: Godrej Golf Crest, Godrej Golf Crest Panvel</li><li>Location: Godrej luxury flats Panvel, luxury flat Navi Mumbai</li><li>Research: Godrej Golf Crest price, 3 BHK / 4 BHK Panvel</li><li>Golf course apartments and high-budget properties</li></ul><p><b>Brigade Granada</b></p><ul><li>Brand: Brigade Granada, Brigade Granada Whitefield</li><li>Developer + location: Brigade new launch Whitefield</li><li>Research: Brigade Granada price, floor plan</li><li>Apartment Whitefield, 2.5 / 3 / 4 BHK, new launch and budget-specific searches</li></ul></div>
+ </div><p class="muted">Use negative keywords to reduce irrelevant traffic. Maintain project-specific landing pages and review search terms regularly.</p></div>
+ <div class="card section"><h3>Campaign-level allocation</h3><div class="tablewrap"><table><thead><tr><th>Project</th><th>Platform</th><th>Campaign</th><th>Budget guidance</th><th>Audience / targeting</th><th>Destination</th></tr></thead><tbody>
+  <tr><td>Godrej Golf Crest</td><td>Meta</td><td>Website lead generation</td><td>Within 40% Meta share; priority over instant forms</td><td>Luxury segments, relevant audience suggestions</td><td>Project landing page</td></tr>
+  <tr><td>Godrej Golf Crest</td><td>Meta</td><td>Instant forms</td><td>Lower-budget test within Meta share</td><td>Luxury property interests</td><td>Instant form</td></tr>
+  <tr><td>Godrej Golf Crest</td><td>Meta</td><td>Remarketing</td><td>Within Meta share</td><td>7 / 30 / 60-day website visitors</td><td>Project landing page</td></tr>
+  <tr><td>Godrej Golf Crest</td><td>Google</td><td>Brand + non-brand Search</td><td>60% Google share</td><td>Brand, Panvel, luxury apartment and BHK intent</td><td>Project landing page</td></tr>
+  <tr><td>Brigade Granada</td><td>Meta</td><td>Website lead generation</td><td>Within 60% Meta share; primary lead route</td><td>Real estate and investment interests</td><td>Project landing page</td></tr>
+  <tr><td>Brigade Granada</td><td>Meta</td><td>Instant forms + remarketing</td><td>Test within Meta share</td><td>Property interests; 7 / 30 / 60-day visitors</td><td>Instant form / landing page</td></tr>
+  <tr><td>Brigade Granada</td><td>Google</td><td>Brand + non-brand Search</td><td>40% Google share</td><td>Brand, Whitefield, apartment, BHK and launch intent</td><td>Project landing page</td></tr>
+ </tbody></table></div></div>
+ <div class="card section"><h3>Pre-launch research checklist</h3><div class="grid g2">
+  <div><b>Project research</b><p class="muted">Verify pricing, location, amenities, payment plans, developer credibility and project details.</p><b>Audience research</b><p class="muted">Review existing CRM data and sales feedback; validate buyer locations, budget preferences and lead quality.</p></div>
+  <div><b>Market research</b><p class="muted">Google Keyword Planner and Google Trends for search demand; Meta Ads Manager for audience research.</p><b>Competitor benchmarking</b><p class="muted">Meta Ad Library and Google Ads Transparency Center. Compare pricing, USPs, creatives and landing pages.</p></div>
+ </div><p class="muted">Competitors named in the plan: Godrej Golf Crest — Hiranandani Fortune City and Wadhwa Wise City. Brigade Granada — Godrej Woodscapes and Prestige Raintree Park.</p></div>
 </section>
 
 <section class="page" id="page-sales">
@@ -137,10 +151,21 @@ th,td{border-bottom:1px solid #e7ebef}
 </section>
 
 <section class="page" id="page-leads">
- <div class="pagehead"><div><div class="eyebrow">Customer-level traceability</div><h2>Lead Quality & Attribution</h2><p>Every buyer record linked to source, owner, project, qualification, activities and commercial outcome.</p></div></div>
- <div class="kpis" id="leadKpis"></div>
- <div class="card section"><div class="sectionhead"><div><h3>Lead register</h3><p>Select any record to inspect its complete journey and activity timeline.</p></div><input class="search" id="leadSearch" placeholder="Search lead, buyer, project, campaign or owner"></div><div class="tablewrap"><table><thead><tr><th>Lead ID</th><th>Buyer</th><th>City</th><th>Project</th><th>Source / campaign</th><th>Owner</th><th>Stage</th><th>Last activity</th><th>Next action</th><th>Ageing</th><th>Open</th></tr></thead><tbody id="leadRows"></tbody></table></div></div>
- <div class="grid g3 section"><div class="card"><h3>Lead identity</h3><p class="muted">Lead ID, buyer contact, consent, duplicate master ID and created timestamp.</p></div><div class="card"><h3>Qualification profile</h3><p class="muted">Budget range, configuration, purchase timeline, preferred location and SQL decision.</p></div><div class="card"><h3>Attribution & ownership</h3><p class="muted">First/last source, UTM, campaign identifiers, assigned owner and reassignment history.</p></div></div>
+ <div class="pagehead"><div><div class="eyebrow">QUALITY FEEDBACK LOOP</div><h2>Lead Quality & Outcomes</h2><p>Connect each paid enquiry to its actual sales outcome. This feedback determines which campaigns deserve more budget.</p></div></div>
+ <div class="grid g3">
+  <div class="card"><h3>Lead record</h3><p class="muted">Lead ID, created date, project, city, source, campaign ID, ad set, ad, landing page, UTM and click ID.</p></div>
+  <div class="card"><h3>Qualification</h3><p class="muted">Contact attempted, connected, MQL / SQL decision, budget fit, purchase timeline and rejection reason.</p></div>
+  <div class="card"><h3>Outcome</h3><p class="muted">Site visit scheduled and completed, booking status, booking date and confirmed transaction value.</p></div>
+ </div>
+ <div class="card section"><h3>Required sales feedback fields</h3><div class="tablewrap"><table><thead><tr><th>Field</th><th>What the team must enter</th><th>Why it matters</th></tr></thead><tbody>
+ <tr><td>Lead ID</td><td>Unique CRM lead reference</td><td>Connects sales outcome to paid campaign</td></tr>
+ <tr><td>Campaign / Ad / UTM</td><td>Preserve captured IDs and raw UTMs</td><td>Accurate campaign attribution</td></tr>
+ <tr><td>Qualification status</td><td>MQL, SQL, rejected or nurture</td><td>Qualified lead rate and cost per qualified lead</td></tr>
+ <tr><td>Rejection reason</td><td>Budget, location, project fit, low intent, duplicate, invalid contact or no response</td><td>Audience and campaign optimisation</td></tr>
+ <tr><td>Site visit</td><td>Scheduled date and completed date separately</td><td>Cost per completed site visit</td></tr>
+ <tr><td>Booking</td><td>Confirmed status, date and transaction value</td><td>Booking conversion and media CAC</td></tr>
+ </tbody></table></div></div>
+ <div class="notice section">Do not count platform-reported form submissions as unique CRM leads. Deduplicate enquiries and use sales-confirmed qualification and completed visit events.</div>
 </section>
 
 <section class="page" id="page-revenue">
@@ -152,18 +177,42 @@ th,td{border-bottom:1px solid #e7ebef}
 </section>
 
 <section class="page" id="page-reports">
- <div class="pagehead"><div><div class="eyebrow">Performance over time</div><h2>Performance Reports</h2><p>Consistent week, month and quarter reporting using each stage's actual event date.</p></div></div>
- <div class="card"><div class="pillrow"><button class="pillbtn active" data-periodtab="week">Weekly</button><button class="pillbtn" data-periodtab="month">Monthly</button><button class="pillbtn" data-periodtab="quarter">Quarterly</button></div><div class="tablewrap section"><table><thead><tr><th>Period</th><th>Spend</th><th>Leads</th><th>MQL</th><th>SQL</th><th>Visits</th><th>Bookings</th><th>GTV</th><th>Commission earned</th><th>Cash received</th><th>Cost / SQL</th></tr></thead><tbody id="periodRows"></tbody></table></div></div>
- <div class="grid g2 section"><div class="card"><h3>Forecast methodology</h3><div class="callout"><b>Booking forecast</b><p>Open pipeline × stage-specific historical conversion probability, adjusted for project, city and time-to-close.</p></div><div class="callout"><b>Commission forecast</b><p>Expected bookings × contractual commission terms and milestone probability.</p></div><div class="callout"><b>Cash forecast</b><p>Invoice due schedule × collection probability, net of overdue and disputed invoices.</p></div></div><div class="card"><h3>Forecast confidence & guardrails</h3><p class="muted">Display base, upside and downside scenarios, sample size, assumptions, last refresh date and forecast error. Never mix pipeline forecasts with realised bookings or collections.</p><span class="tag warn">Requires historical conversion data</span></div></div>
- <div class="card section"><h3>Period-over-period comparison dimensions</h3><div class="grid g3"><div><b>Acquisition</b><p class="muted">Spend, CPL, cost per SQL, source mix, lead validity.</p></div><div><b>Sales</b><p class="muted">Contact SLA, SQL rate, visit rate, booking conversion, sales velocity.</p></div><div><b>Commercial</b><p class="muted">GTV, commission earned, invoice value, cash received, outstanding.</p></div></div></div>
+ <div class="pagehead"><div><div class="eyebrow">MEASUREMENT & DECISIONS</div><h2>KPIs & Optimisation</h2><p>Judge media performance on lead quality and business outcomes, not lead volume alone.</p></div></div>
+ <div class="card"><h3>Core business KPIs</h3><div class="tablewrap"><table><thead><tr><th>KPI</th><th>Calculation</th><th>Decision it informs</th></tr></thead><tbody>
+ <tr><td>Cost per lead</td><td>Media spend ÷ unique attributed leads</td><td>Acquisition cost; investigate lead validity before scaling.</td></tr>
+ <tr><td>Qualified lead rate</td><td>Qualified leads ÷ unique attributed leads</td><td>Audience, targeting and lead-form quality.</td></tr>
+ <tr><td>Cost per qualified lead</td><td>Media spend ÷ qualified leads</td><td>Compare channel and campaign quality-adjusted efficiency.</td></tr>
+ <tr><td>Cost per site visit</td><td>Media spend ÷ completed site visits</td><td>Cost to generate genuine property consideration.</td></tr>
+ <tr><td>Booking conversion rate</td><td>Confirmed bookings ÷ completed site visits</td><td>Down-funnel campaign effectiveness.</td></tr>
+ <tr><td>Customer acquisition cost</td><td>Media spend ÷ confirmed bookings</td><td>Media-only CAC; fully loaded CAC needs sales and other acquisition costs.</td></tr>
+ </tbody></table></div></div>
+ <div class="card section"><h3>Optimisation actions from the media strategy</h3><ol>
+ <li>Review keyword, creative and landing-page performance.</li>
+ <li>Analyse lead quality using CRM and sales feedback.</li>
+ <li>Reallocate budgets based on qualified leads and site visits, not CPL alone.</li>
+ <li>Share qualified lead data back with Meta and Google for better optimisation using Conversion API and Enhanced Conversions, subject to consent, implementation and platform requirements.</li>
+ </ol></div>
+ <div class="card section"><h3>Management review cadence</h3><div class="grid g3">
+ <div><b>Daily</b><p class="muted">Spend pacing, delivery, disapprovals, tracking failures and lead flow.</p></div>
+ <div><b>Weekly</b><p class="muted">CPL, qualified lead rate, cost per qualified lead, search terms, creatives and site visits.</p></div>
+ <div><b>Monthly</b><p class="muted">Project and channel mix, booking conversion, media CAC and budget reallocation.</p></div>
+ </div></div>
 </section>
 
 <section class="page" id="page-admin">
- <div class="pagehead"><div><div class="eyebrow">Platform governance</div><h2>Data & Administration</h2><p>Data integrity, source integrations, permissions and operational controls.</p></div></div>
- <div class="grid g3" id="integrationCards"></div>
- <div class="card section"><h3>Data quality centre</h3><div class="tablewrap"><table><thead><tr><th>Exception</th><th>Records affected</th><th>Business impact</th><th>Recommended resolution</th><th>Owner</th><th>Status</th></tr></thead><tbody id="qualityRows"></tbody></table></div></div>
- <div class="card section"><h3>Core data model</h3><div class="grid g3"><div><b>Acquisition entities</b><p class="muted">Channel, account, campaign, ad set, ad, keyword, landing page, UTM and spend.</p></div><div><b>Lead & sales entities</b><p class="muted">Lead, contact, owner, assignment, activity, qualification, stage history, visit and booking.</p></div><div><b>Commercial entities</b><p class="muted">Project, developer, commission agreement, commission ledger, invoice, receipt and reconciliation.</p></div></div></div>
- <div class="card section"><h3>Access, audit and administration requirements</h3><div class="tablewrap"><table><thead><tr><th>Role</th><th>Access scope</th><th>Permissions</th><th>Audit requirement</th></tr></thead><tbody><tr><td>CEO</td><td>All business units</td><td>View, export, approve decisions</td><td>Decision and export log</td></tr><tr><td>Marketing</td><td>Campaign and lead attribution</td><td>Manage campaign mapping, view outcomes</td><td>Spend and attribution changes</td></tr><tr><td>Sales manager</td><td>Assigned city / team</td><td>Assign leads, update stages, inspect activities</td><td>Owner and stage changes</td></tr><tr><td>Salesperson</td><td>Own assigned leads</td><td>Record calls, follow-ups, visits and notes</td><td>Activity timestamp and user</td></tr><tr><td>Finance</td><td>Bookings and receivables</td><td>Manage invoices, receipts and reconciliation</td><td>Financial changes and approvals</td></tr></tbody></table></div></div>
+ <div class="pagehead"><div><div class="eyebrow">MEASUREMENT FOUNDATION</div><h2>Tracking & Measurement</h2><p>Minimum tracking required to connect media investment with qualified leads and bookings.</p></div></div>
+ <div class="grid g2">
+ <div class="card"><h3>Website and analytics</h3><ul><li>GA4 events for landing-page views and form submissions</li><li>Separate events for call clicks and WhatsApp clicks</li><li>Thank-you page or event validation</li><li>Mobile landing-page and form QA</li><li>Project-level landing-page URLs and IDs</li></ul></div>
+ <div class="card"><h3>Advertising platforms</h3><ul><li>Meta Pixel and Conversions API event validation</li><li>Google Ads conversion actions and Enhanced Conversions</li><li>Capture GCLID, GBRAID, WBRAID and FBCLID where applicable</li><li>Preserve UTMs and campaign/ad identifiers</li><li>Define attribution window and reporting timezone</li></ul></div>
+ </div>
+ <div class="card section"><h3>Data required for dashboard reporting</h3><div class="tablewrap"><table><thead><tr><th>Data set</th><th>Minimum grain</th><th>Owner</th><th>Refresh</th></tr></thead><tbody>
+ <tr><td>Campaign setup</td><td>Project × platform × campaign × ad set × ad</td><td>Performance Marketing</td><td>At launch / changes</td></tr>
+ <tr><td>Platform delivery</td><td>Date × campaign × ad set × ad</td><td>Performance Marketing</td><td>Daily</td></tr>
+ <tr><td>Lead attribution</td><td>One row per unique lead</td><td>Marketing Ops / CRM Ops</td><td>Daily or real time</td></tr>
+ <tr><td>Lead quality and outcomes</td><td>One row per lead, updated as stages change</td><td>Sales Ops</td><td>Daily</td></tr>
+ <tr><td>Budget allocation</td><td>Project × platform × period</td><td>Marketing Lead</td><td>Monthly / revisions</td></tr>
+ </tbody></table></div></div>
+ <div class="notice section">The percentages shown in this dashboard are taken from the supplied media plan. No absolute media budget, campaign targets or live results were visible in the provided slides; these must be added before performance-versus-target reporting can be calculated.</div>
 </section>
 <div class="footer">The dashboard currently runs on local demo records in the browser. A production deployment requires a database, authentication, permission model, CRM and ad-platform integrations, finance imports, scheduled refreshes and audit logging.</div>
 </main></div></div>
@@ -172,43 +221,22 @@ th,td{border-bottom:1px solid #e7ebef}
 <script>
 const owners=['Riya Shah','Aarav Mehta','Neha Iyer','Kabir Rao','Ananya Das','Ishaan Kapoor'];
 const projects=[
- {name:'Lodha Sarjapur',city:'Bengaluru',area:'Sarjapur',price:'₹1.79 Cr',ticket:17900000},
- {name:'Godrej Regal Pavilion',city:'Hyderabad',area:'Rajendra Nagar',price:'₹1.10 Cr',ticket:11000000},
- {name:'Birla Evam',city:'Pune',area:'Manjari',price:'₹77 L',ticket:7700000},
- {name:'Hiranandani',city:'Pune',area:'Hinjewadi',price:'₹54.99 L',ticket:5499000},
- {name:'Godrej Eternal Palms',city:'Navi Mumbai',area:'Sanpada',price:'₹2.99 Cr',ticket:29900000},
- {name:'TVS Emrald',city:'Bengaluru',area:'Thanisandra',price:'₹1.32 Cr',ticket:13200000},
- {name:'Godrej AeroPhase',city:'Navi Mumbai',area:'Panvel',price:'₹1.19 Cr',ticket:11900000},
- {name:'Godrej MSR City',city:'Bengaluru',area:'Shettigere',price:'₹1.30 Cr',ticket:13000000}
+ {name:'Godrej Golf Crest',city:'Navi Mumbai',area:'Panvel',price:'₹3.09 Cr',ticket:30900000,position:'Luxury residential',configuration:'3 & 4 BHK sky villas',usp:'Golf course, spacious homes, greenery and premium amenities',buyer:'High-budget buyers and investors',age:'35–60',income:'₹50L–₹1Cr+ annually',occupation:'Business owners, senior professionals, CXOs',buyerType:'Luxury home upgraders, investors, end users',locations:'Mumbai, Navi Mumbai, Thane, Panvel',interests:'Luxury properties, real estate investment',motivation:'Exclusivity, lifestyle and long-term ownership',meta:40,google:60},
+ {name:'Brigade Granada',city:'Bengaluru',area:'Whitefield',price:'₹1.45 Cr',ticket:14500000,position:'Premium residential',configuration:'2.5, 3 & 4 BHK apartments',usp:'IT hub connectivity, township living and family amenities',buyer:'Working professionals, families and investors',age:'28–50',income:'₹25L–₹55L+ annually',occupation:'IT professionals, corporate employees, managers',buyerType:'First-time premium buyers, families, investors',locations:'Whitefield, KR Puram, Hoodi, Mahadevapura, Varthur, Bangalore',interests:'Apartments, property investment, home buying',motivation:'Connectivity, spacious homes and community living',meta:60,google:40}
 ];
 const campaigns=[
- {id:'GGL-001',name:'Search · Project intent',platform:'Google Ads',city:'Bengaluru',spend:145000,adset:'High-intent project terms',ad:'Responsive Search Ad A',keyword:'Lodha Sarjapur price',landing:'/lodha-sarjapur',utm:'google_search_lodha'},
- {id:'GGL-002',name:'Search · Hyderabad projects',platform:'Google Ads',city:'Hyderabad',spend:95000,adset:'Project and location terms',ad:'Responsive Search Ad B',keyword:'Godrej Regal Pavilion',landing:'/godrej-regal',utm:'google_search_regal'},
- {id:'META-001',name:'Lead Gen · Pune',platform:'Meta Ads',city:'Pune',spend:125000,adset:'Lookalike · property intent',ad:'Carousel · 2/3 BHK',keyword:'Interest + location',landing:'/birla-evam',utm:'meta_leadgen_pune'},
- {id:'META-002',name:'Retargeting · Multi-city',platform:'Meta Ads',city:'All cities',spend:65000,adset:'Website visitors · 30 days',ad:'Project walkthrough video',keyword:'Retargeting audience',landing:'/projects',utm:'meta_retarget_all'},
- {id:'PORT-001',name:'Property portal listings',platform:'Portals',city:'All cities',spend:85000,adset:'Featured project listings',ad:'Project listing cards',keyword:'Portal search placement',landing:'/projects',utm:'portal_featured'},
- {id:'ORG-001',name:'Organic & referrals',platform:'Organic / Referral',city:'All cities',spend:0,adset:'Organic discovery',ad:'Editorial / referral',keyword:'Brand and referral',landing:'/',utm:'organic_referral'}
+ {id:'GGC-META-WEB',name:'Godrej Golf Crest · Website Lead Generation',platform:'Meta Ads',city:'Navi Mumbai',project:'Godrej Golf Crest',spend:0,allocation:'40% of project budget',adset:'Luxury segments · Advantage+ audience suggestions',ad:'Video, static image and carousel',keyword:'Luxury lifestyle, golf course, premium configurations',landing:'Project-specific landing page',utm:'meta / paid_social / golf_crest_web',objective:'Website lead generation'},
+ {id:'GGC-META-FORM',name:'Godrej Golf Crest · Instant Forms',platform:'Meta Ads',city:'Navi Mumbai',project:'Godrej Golf Crest',spend:0,allocation:'Test at lower budget within Meta allocation',adset:'Luxury property interest audiences',ad:'Static image and carousel',keyword:'High-intent property preference and purchase timeline',landing:'Meta instant form',utm:'meta / paid_social / golf_crest_form',objective:'Instant form lead generation'},
+ {id:'GGC-META-RT',name:'Godrej Golf Crest · Remarketing',platform:'Meta Ads',city:'Navi Mumbai',project:'Godrej Golf Crest',spend:0,allocation:'Within Meta allocation',adset:'Website visitors · 7 / 30 / 60 days',ad:'Project walkthrough and lifestyle creatives',keyword:'Retargeting audiences',landing:'Project-specific landing page',utm:'meta / remarketing / golf_crest',objective:'Remarketing'},
+ {id:'GGC-GGL-BRAND',name:'Godrej Golf Crest · Brand Search',platform:'Google Ads',city:'Navi Mumbai',project:'Godrej Golf Crest',spend:0,allocation:'60% of project budget',adset:'Exact and phrase match brand terms',ad:'Responsive Search Ads',keyword:'Godrej Golf Crest, Godrej Golf Crest Panvel',landing:'Project-specific landing page',utm:'google / cpc / golf_crest_brand',objective:'Search leads'},
+ {id:'GGC-GGL-NONBRAND',name:'Godrej Golf Crest · Non-brand Search',platform:'Google Ads',city:'Navi Mumbai',project:'Godrej Golf Crest',spend:0,allocation:'Within Google allocation',adset:'Luxury apartment, 3/4 BHK, golf course, high-budget property groups',ad:'Responsive Search Ads',keyword:'Luxury apartment Panvel, 3 BHK Panvel, 4 BHK Panvel, golf course apartment Mumbai, high-budget properties Navi Mumbai',landing:'Project-specific landing page',utm:'google / cpc / golf_crest_nonbrand',objective:'Search leads'},
+ {id:'BG-META-WEB',name:'Brigade Granada · Website Lead Generation',platform:'Meta Ads',city:'Bengaluru',project:'Brigade Granada',spend:0,allocation:'60% of project budget',adset:'Real estate and investment interest · Advantage+ audience suggestions',ad:'Video, static image and carousel',keyword:'Location, township, walk-through, price and configurations',landing:'Project-specific landing page',utm:'meta / paid_social / brigade_granada_web',objective:'Website lead generation'},
+ {id:'BG-META-FORM',name:'Brigade Granada · Instant Forms',platform:'Meta Ads',city:'Bengaluru',project:'Brigade Granada',spend:0,allocation:'Test within Meta allocation',adset:'Real estate and investment interest',ad:'Static image and carousel',keyword:'Property preference and purchase timeline',landing:'Meta instant form',utm:'meta / paid_social / brigade_granada_form',objective:'Instant form lead generation'},
+ {id:'BG-META-RT',name:'Brigade Granada · Remarketing',platform:'Meta Ads',city:'Bengaluru',project:'Brigade Granada',spend:0,allocation:'Within Meta allocation',adset:'Website visitors · 7 / 30 / 60 days',ad:'Project walkthrough and amenity creatives',keyword:'Retargeting audiences',landing:'Project-specific landing page',utm:'meta / remarketing / brigade_granada',objective:'Remarketing'},
+ {id:'BG-GGL-BRAND',name:'Brigade Granada · Brand Search',platform:'Google Ads',city:'Bengaluru',project:'Brigade Granada',spend:0,allocation:'40% of project budget',adset:'Exact and phrase match brand terms',ad:'Responsive Search Ads',keyword:'Brigade Granada, Brigade Granada Whitefield',landing:'Project-specific landing page',utm:'google / cpc / brigade_granada_brand',objective:'Search leads'},
+ {id:'BG-GGL-NONBRAND',name:'Brigade Granada · Non-brand Search',platform:'Google Ads',city:'Bengaluru',project:'Brigade Granada',spend:0,allocation:'Within Google allocation',adset:'Apartment Whitefield, 2.5/3/4 BHK, new launch, budget-specific groups',ad:'Responsive Search Ads',keyword:'Apartment Whitefield, premium apartment Whitefield, 3 BHK Whitefield, 4 BHK Whitefield, new launch apartment Whitefield, luxury flat Whitefield',landing:'Project-specific landing page',utm:'google / cpc / brigade_granada_nonbrand',objective:'Search leads'}
 ];
-const raw=[
-['TCI-3101','Buyer 001','Bengaluru','Lodha Sarjapur','GGL-001','Riya Shah','Booked','₹1.79 Cr',7,'Site visit completed','Negotiation / booking docs'],
-['TCI-3102','Buyer 002','Hyderabad','Godrej Regal Pavilion','GGL-002','Aarav Mehta','Booked','₹1.10 Cr',4,'Site visit completed','Booking documentation'],
-['TCI-3103','Buyer 003','Pune','Birla Evam','META-001','Neha Iyer','Booked','₹77 L',6,'Site visit completed','Payment milestone follow-up'],
-['TCI-3104','Buyer 004','Navi Mumbai','Godrej Eternal Palms','PORT-001','Kabir Rao','Negotiation','',9,'Site visit completed','Commercial discussion'],
-['TCI-3105','Buyer 005','Bengaluru','TVS Emrald','META-002','Ananya Das','Visit Completed','',3,'Site visit completed','Collect buyer feedback'],
-['TCI-3106','Buyer 006','Hyderabad','Godrej Regal Pavilion','GGL-002','Ishaan Kapoor','SQL','',5,'Qualification call','Schedule site visit'],
-['TCI-3107','Buyer 007','Pune','Hiranandani','META-001','Neha Iyer','SQL','',4,'Budget discussion','Confirm visit date'],
-['TCI-3108','Buyer 008','Bengaluru','Godrej MSR City','GGL-001','Riya Shah','SQL','',2,'Requirement call','Share unit options'],
-['TCI-3109','Buyer 009','Navi Mumbai','Godrej AeroPhase','META-002','Kabir Rao','MQL','',8,'WhatsApp sent','Validate purchase timeline'],
-['TCI-3110','Buyer 010','Bengaluru','Lodha Sarjapur','GGL-001','Ananya Das','MQL','',2,'Call connected','Confirm budget range'],
-['TCI-3111','Buyer 011','Pune','Birla Evam','PORT-001','Neha Iyer','Contacted','',1,'First call','Qualification questions'],
-['TCI-3112','Buyer 012','Hyderabad','Godrej Regal Pavilion','META-002','Aarav Mehta','Contacted','',3,'WhatsApp sent','Call back tomorrow'],
-['TCI-3113','Buyer 013','Bengaluru','TVS Emrald','GGL-001','Riya Shah','New','',0,'Lead received','First call pending'],
-['TCI-3114','Buyer 014','Navi Mumbai','Godrej Eternal Palms','PORT-001','Kabir Rao','Lost','',12,'Call disconnected','Close · invalid contact'],
-['TCI-3115','Buyer 015','Pune','Hiranandani','ORG-001','Neha Iyer','SQL','',6,'Requirement call','Arrange site visit'],
-['TCI-3116','Buyer 016','Bengaluru','Godrej MSR City','META-002','Ishaan Kapoor','Visit Scheduled','',2,'Visit scheduled','Confirm attendance'],
-['TCI-3117','Buyer 017','Hyderabad','Godrej Regal Pavilion','GGL-002','Aarav Mehta','MQL','',7,'WhatsApp sent','Budget mismatch validation'],
-['TCI-3118','Buyer 018','Navi Mumbai','Godrej AeroPhase','PORT-001','Kabir Rao','SQL','',5,'Qualification call','Schedule site visit']
-];
+const raw=[];
 const leads=raw.map((r,i)=>{const p=projects.find(x=>x.name===r[3]);const c=campaigns.find(x=>x.id===r[4]);return {id:r[0],buyer:r[1],city:r[2],project:r[3],area:p.area,campaign:r[4],campaignName:c.name,platform:c.platform,owner:r[5],stage:r[6],gtv:r[7],age:r[8],last:r[9],next:r[10],budget:'₹90L–₹1.5Cr',timeline:i%3===0?'0–3 months':i%3===1?'3–6 months':'6–12 months',config:i%2?'3 BHK':'2 BHK',source:c.platform,created:'2026-12-'+String(1+(i%18)).padStart(2,'0'),response:i%4===0?8:i%4===1?18:i%4===2?32:55,sql:['SQL','Visit Scheduled','Visit Completed','Negotiation','Booked'].includes(r[6]),visit:['Visit Scheduled','Visit Completed','Negotiation','Booked'].includes(r[6]),booking:r[6]==='Booked',lost:r[6]==='Lost'};});
 const spend=campaigns.reduce((s,c)=>s+c.spend,0);
 const commissionRate=.015;
