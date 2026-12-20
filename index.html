@@ -33,7 +33,7 @@ main{max-width:1600px;margin:auto;padding:22px clamp(14px,3vw,34px) 50px}
 <header class="top">
  <div class="toprow"><div class="brand"><h1>The Choosy Investor</h1><p>Master marketing, sales & revenue intelligence</p></div><span class="demo">DEMO DATA · NOT LIVE CRM</span></div>
  <nav aria-label="Dashboard sections">
-  <a href="#overview" class="active">Overview</a><a href="#sales">Sales Team</a><a href="#cities">City & Projects</a><a href="#attribution">Campaigns</a><a href="#funnel">SQL Funnel</a><a href="#reports">Period Reports</a><a href="#finance">Financials</a><a href="#leads">Lead Register</a>
+  <a href="#overview" class="active">Overview</a><a href="#sales">Sales Team</a><a href="#cities">City & Projects</a><a href="#attribution">Campaigns</a><a href="#funnel">SQL Funnel</a><a href="#reports">Period Reports</a><a href="#finance">Financials</a><a href="#leads">Lead Register</a><a href="#decisions">CEO Decision Centre</a>
  </nav>
 </header>
 <main>
@@ -58,11 +58,6 @@ main{max-width:1600px;margin:auto;padding:22px clamp(14px,3vw,34px) 50px}
    <div class="barrow"><span>Portals</span><div class="track"><div class="fill gold" style="width:20%"></div></div><b>₹3.7L</b></div>
    <div class="barrow"><span>Other</span><div class="track"><div class="fill red" style="width:10%"></div></div><b>₹1.9L</b></div>
   </div></div>
-  <div class="panel"><h3>CEO attention points</h3>
-   <div class="insight"><b>Lead volume is not the outcome</b><p>Judge channels by SQLs, completed visits, bookings and realised commission—not CPL alone.</p></div>
-   <div class="insight"><b>Sales follow-up is a conversion lever</b><p>Track first-response time, next follow-up due date and ageing for every assigned lead.</p></div>
-   <div class="insight"><b>Cash must be reconciled to bookings</b><p>Separate booking value, commission receivable, invoice raised and cash received.</p></div>
-  </div>
  </div>
 </section>
 
@@ -81,7 +76,13 @@ main{max-width:1600px;margin:auto;padding:22px clamp(14px,3vw,34px) 50px}
  <div class="grid3" style="margin-top:12px">
   <div class="panel"><h3>Follow-up control</h3><div class="funnelrow"><span>Follow-up due today</span><b>27</b></div><div class="funnelrow"><span>Overdue follow-ups</span><b>14</b></div><div class="funnelrow"><span>No activity in 7 days</span><b>19</b></div></div>
   <div class="panel"><h3>Sales conversion</h3><div class="funnelrow"><span>Assigned → contacted</span><b>70.0%</b></div><div class="funnelrow"><span>Contacted → SQL</span><b>32.7%</b></div><div class="funnelrow"><span>SQL → booking</span><b>4.2%</b></div></div>
-  <div class="panel"><h3>Sales management alerts</h3><div class="insight"><b>Unworked leads</b><p>Escalate leads without first contact within the agreed SLA.</p></div><div class="insight"><b>Ageing SQLs</b><p>Review qualified buyers with no visit or next action booked.</p></div></div>
+  <div class="panel"><h3>Sales management alerts · detail</h3>
+   <div class="insight"><b>Unworked leads by owner</b><p>List each lead with no first contact, owner, received time, SLA breach duration and escalation status.</p></div>
+   <div class="insight"><b>Overdue follow-ups</b><p>Show buyer, project, owner, last interaction, promised follow-up date and days overdue.</p></div>
+   <div class="insight"><b>Ageing SQLs without visits</b><p>Identify qualified buyers with no visit scheduled, the blocker, next action and accountable owner.</p></div>
+   <div class="insight"><b>Visit-to-booking drop-offs</b><p>Track completed visits without feedback, negotiation or a dated next step.</p></div>
+   <div class="insight"><b>Owner workload & conversion gaps</b><p>Compare active lead load, response SLA, SQL rate, visit rate and booking rate by salesperson.</p></div>
+  </div>
  </div>
 </section>
 
@@ -175,6 +176,29 @@ main{max-width:1600px;margin:auto;padding:22px clamp(14px,3vw,34px) 50px}
  <tr data-city="Bengaluru" data-owner="Ananya Das"><td>TCI-2405</td><td>Buyer 005</td><td>Bengaluru</td><td>TVS Emrald</td><td>Meta · Retargeting</td><td>Ananya Das</td><td><span class="pill">New</span></td><td>Lead received · Today</td><td>First call pending</td><td>0 days</td></tr>
  <tr data-city="Hyderabad" data-owner="Ishaan Kapoor"><td>TCI-2406</td><td>Buyer 006</td><td>Hyderabad</td><td>Godrej Regal Pavilion</td><td>Google · Search</td><td>Ishaan Kapoor</td><td><span class="pill warn">MQL</span></td><td>Call · 19 Dec</td><td>SQL validation</td><td>3 days</td></tr>
  </tbody></table></div></div>
+</section>
+
+<section class="section" id="decisions">
+ <div class="sectionhead"><div><h2>9. CEO Decision Centre</h2><p>Detailed management review to guide investment and operating decisions. All examples remain synthetic.</p></div></div>
+ <div class="grid2">
+  <div class="panel"><h3>Marketing investment review</h3>
+   <div class="insight"><b>Do not optimise on CPL alone</b><p>Compare cost per SQL, cost per completed visit, cost per booking and commission collected by channel, campaign, city and project.</p></div>
+   <div class="insight"><b>Shift budget only after quality validation</b><p>Review lead validity, SQL acceptance, visit completion and booking outcomes before increasing or reducing a campaign budget.</p></div>
+   <div class="insight"><b>Check sales capacity before scaling</b><p>Confirm each city team can respond within SLA and work the additional lead volume.</p></div>
+  </div>
+  <div class="panel"><h3>Business control review</h3>
+   <div class="insight"><b>City and project concentration</b><p>Review whether spend and sales outcomes are overly concentrated in a small number of projects or locations.</p></div>
+   <div class="insight"><b>Commission realisation</b><p>Reconcile booked GTV to developer commission terms, invoice milestones, receipts and ageing outstanding.</p></div>
+   <div class="insight"><b>Data quality exceptions</b><p>Review missing campaign IDs, duplicate leads, unassigned owners, missing stage dates and booking-to-invoice mismatches.</p></div>
+  </div>
+ </div>
+ <div class="panel" style="margin-top:12px"><h3>Decision log · recommended fields</h3>
+  <div class="tablewrap"><table><thead><tr><th>Review date</th><th>Decision area</th><th>Evidence reviewed</th><th>Decision / action</th><th>Owner</th><th>Due date</th><th>Outcome</th></tr></thead><tbody>
+   <tr><td>To be populated</td><td>Channel budget</td><td>Cost / SQL, cost / visit, booking rate</td><td>Record approved budget change</td><td>Marketing lead</td><td>Set date</td><td>Pending</td></tr>
+   <tr><td>To be populated</td><td>Sales SLA</td><td>First response, overdue follow-ups</td><td>Record coaching or capacity action</td><td>Sales manager</td><td>Set date</td><td>Pending</td></tr>
+   <tr><td>To be populated</td><td>Collections</td><td>Invoice ageing, receipts, commission due</td><td>Record developer follow-up</td><td>Finance owner</td><td>Set date</td><td>Pending</td></tr>
+  </tbody></table></div>
+ </div>
 </section>
 <div class="footer">Prototype only. Sales names, lead records, campaign metrics, city metrics, GTV, commission and cash amounts are synthetic and must not be used as actual company reporting. To make this a real operating dashboard, connect the CRM, ad platforms, sales activity capture, project master and commission/finance ledger, with role-based access and audit history.</div>
 </main>
