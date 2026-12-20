@@ -1,10 +1,57 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b1422"><title>The Choosy Investor | Performance Performance Marketing Intelligence</title>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b1422"><title>The Choosy Investor | Performance Marketing Dashboard</title>
 <style>
 :root{--bg:#0a1220;--surface:#111e30;--surface2:#17283d;--line:#293e57;--text:#edf3fb;--muted:#96a9c0;--teal:#53c8b7;--blue:#8ab6ff;--gold:#efbd70;--red:#f18a8a;--green:#8ed5a9;--purple:#c1a4ff}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:14px/1.5 Inter,system-ui,-apple-system,Segoe UI,sans-serif}button,input,select{font:inherit}.shell{display:grid;grid-template-columns:245px 1fr;min-height:100vh}.side{background:#0d1929;border-right:1px solid var(--line);padding:22px 14px;position:sticky;top:0;height:100vh;overflow:auto}.logo{padding:0 10px 22px}.logo b{font-size:17px;display:block}.logo span{font-size:11px;color:var(--muted)}.demo{display:inline-block;margin-top:10px;border:1px solid #715b34;color:#f1d6a3;background:#2c271d;border-radius:20px;padding:3px 8px;font-size:9px;font-weight:800;letter-spacing:.08em}.navgroup{margin:16px 0}.navgroup label{display:block;color:#6f849d;text-transform:uppercase;letter-spacing:.12em;font-size:9px;padding:0 11px 7px}.navbtn{width:100%;display:flex;gap:10px;align-items:center;text-align:left;border:0;background:transparent;color:#b5c4d7;padding:10px 11px;border-radius:8px;cursor:pointer;font-size:12px}.navbtn:hover,.navbtn.active{background:#1b354b;color:white}.navbtn .ico{width:19px;text-align:center;color:var(--teal)}.main{min-width:0}.top{position:sticky;top:0;z-index:5;background:#0d1929ed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding:14px 25px}.toprow{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}.top h1{font-size:16px;margin:0}.top p{font-size:11px;color:var(--muted);margin:2px 0 0}.filters{display:flex;gap:8px;flex-wrap:wrap}.filters select,.filters input,.search{background:var(--surface2);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-size:11px}.content{max-width:1600px;margin:auto;padding:24px 25px 55px}.page{display:none}.page.active{display:block}.pagehead{display:flex;justify-content:space-between;align-items:flex-end;gap:14px;flex-wrap:wrap;margin-bottom:17px}.eyebrow{font-size:10px;color:var(--teal);font-weight:800;letter-spacing:.13em;text-transform:uppercase}.pagehead h2{font-size:23px;margin:3px 0}.pagehead p{color:var(--muted);font-size:12px;margin:0}.stamp{font-size:10px;color:#f1d6a3;border:1px solid #715b34;background:#2c271d;border-radius:20px;padding:5px 9px}.notice{padding:11px 13px;border:1px solid #715b34;background:#28251f;color:#f0d7a8;border-radius:10px;font-size:11px;margin-bottom:16px}.grid{display:grid;gap:12px}.g2{grid-template-columns:repeat(2,minmax(0,1fr))}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.g4{grid-template-columns:repeat(4,minmax(0,1fr))}.kpis{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}.card,.kpi{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:15px;min-width:0}.kpi label{color:var(--muted);font-size:10px}.kpi strong{display:block;font-size:22px;margin:6px 0 1px}.kpi small{font-size:10px;color:var(--teal)}.card h3{font-size:13px;margin:0 0 12px}.muted{color:var(--muted);font-size:11px}.section{margin-top:20px}.sectionhead{display:flex;justify-content:space-between;align-items:end;gap:10px;margin-bottom:10px}.sectionhead h3{font-size:15px;margin:0}.sectionhead p{font-size:11px;color:var(--muted);margin:3px 0 0}.tablewrap{overflow:auto}table{width:100%;border-collapse:collapse;min-width:650px}th,td{padding:10px 9px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap;font-size:11px}th{font-size:9px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;font-weight:700}td strong{font-weight:700}.tag{display:inline-block;border-radius:20px;padding:3px 7px;font-size:9px;background:#243c54;color:#bdd9ef}.tag.good{background:#173d38;color:#9ce5d8}.tag.warn{background:#45361f;color:#f1d092}.tag.bad{background:#472b32;color:#f2a4a4}.tag.purple{background:#352c4d;color:#d3c2ff}.action{border:1px solid var(--line);background:#1a3047;color:#dce9f7;padding:6px 9px;border-radius:7px;cursor:pointer;font-size:10px}.action:hover{border-color:var(--teal)}.bars{display:grid;gap:12px}.barrow{display:grid;grid-template-columns:110px 1fr 65px;gap:9px;align-items:center;font-size:11px}.track{height:8px;border-radius:20px;background:#26394f;overflow:hidden}.fill{height:100%;background:var(--teal);border-radius:20px}.fill.blue{background:var(--blue)}.fill.gold{background:var(--gold)}.fill.purple{background:var(--purple)}.metricline{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--line);font-size:11px}.metricline:last-child{border:0}.metricline b{font-size:12px}.callout{border-left:3px solid var(--teal);padding:2px 0 2px 11px;margin:11px 0}.callout b{font-size:11px}.callout p{font-size:10px;color:var(--muted);margin:3px 0}.citygrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.citycard{background:var(--surface2);border:1px solid var(--line);border-radius:10px;padding:13px;cursor:pointer}.citycard b{font-size:13px}.citycard strong{display:block;font-size:21px;margin:4px 0}.citycard span{color:var(--muted);font-size:10px}.pillrow{display:flex;gap:6px;flex-wrap:wrap}.pillbtn{border:1px solid var(--line);background:var(--surface2);color:#c7d6e7;padding:7px 10px;border-radius:7px;font-size:10px;cursor:pointer}.pillbtn.active{border-color:var(--teal);background:#1a4144;color:white}.empty{padding:20px;color:var(--muted);text-align:center}.modalback{display:none;position:fixed;inset:0;background:#0009;z-index:20;align-items:center;justify-content:center;padding:18px}.modalback.open{display:flex}.modal{width:min(850px,100%);max-height:90vh;overflow:auto;background:#101e30;border:1px solid var(--line);border-radius:14px;padding:20px}.modalhead{display:flex;justify-content:space-between;gap:10px;align-items:start}.modalhead h2{font-size:18px;margin:0}.close{background:transparent;color:white;border:0;font-size:23px;cursor:pointer}.timeline{border-left:1px solid #3b5a72;margin:12px 0 0 5px;padding-left:16px}.event{position:relative;margin:12px 0}.event:before{content:'';position:absolute;left:-21px;top:5px;width:8px;height:8px;background:var(--teal);border-radius:50%}.event b{font-size:11px}.event p{font-size:10px;color:var(--muted);margin:2px 0}.quality{display:flex;align-items:center;gap:9px}.quality .dot{width:8px;height:8px;border-radius:50%;background:var(--gold)}.footer{border-top:1px solid var(--line);margin-top:25px;padding-top:13px;color:#71869e;font-size:10px}
 @media(max-width:1150px){.kpis{grid-template-columns:repeat(3,minmax(0,1fr))}.g4,.citygrid{grid-template-columns:repeat(2,minmax(0,1fr))}.shell{grid-template-columns:210px 1fr}}
 @media(max-width:780px){.shell{display:block}.side{position:relative;height:auto;padding:12px;border-right:0;border-bottom:1px solid var(--line)}.logo{padding:0 5px 10px}.navgroup{margin:8px 0}.navgroup label{display:none}.navgroup .navbtn{display:inline-flex;width:auto;padding:8px 9px}.navgroup{display:flex;overflow-x:auto;gap:4px}.top{position:relative;padding:12px}.content{padding:17px 13px}.g2,.g3{grid-template-columns:1fr}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.citygrid{grid-template-columns:repeat(2,minmax(0,1fr))}.pagehead h2{font-size:20px}}
+
+/* Business-facing performance marketing visual system */
+:root{--bg:#f4f6f8;--surface:#ffffff;--surface2:#f7f9fb;--line:#dce2e8;--text:#172536;--muted:#687789;--teal:#176b67;--blue:#285f91;--gold:#9a6a20;--red:#a33f45;--green:#287452;--purple:#66518f}
+body{background:var(--bg);color:var(--text);font:13px/1.5 Inter,Arial,sans-serif}
+.shell{grid-template-columns:220px 1fr}
+.side{background:#fff;border-right:1px solid var(--line);padding:22px 13px}
+.logo b{font-size:16px;color:#172536}.logo span{color:#687789}
+.demo{border:1px solid #e4d6b8;color:#77561d;background:#fbf6e9;border-radius:4px;font-size:9px}
+.navgroup label{color:#8793a1;font-size:9px}
+.navbtn{color:#445366;border-radius:5px;font-size:12px;padding:9px 10px}
+.navbtn:hover,.navbtn.active{background:#edf3f8;color:#173f62}
+.navbtn .ico{color:#285f91}
+.top{background:#ffffffed;border-bottom:1px solid var(--line);backdrop-filter:blur(8px);padding:13px 25px}
+.top h1{font-size:16px;font-weight:650;color:#172536}
+.top p{color:#687789}
+.filters select,.filters input,.search{background:#fff;color:#26384b;border:1px solid #cfd8e1;border-radius:5px}
+.content{max-width:1500px;padding:24px 26px 48px}
+.pagehead{margin-bottom:20px}
+.eyebrow{color:#285f91;letter-spacing:.08em}
+.pagehead h2{font-size:22px;font-weight:650;color:#172536}
+.pagehead p{font-size:12px;color:#687789}
+.notice{background:#fffaf0;border:1px solid #ead9b5;color:#6e552b;border-radius:5px;padding:10px 13px}
+.card,.kpi{background:#fff;border:1px solid #dce2e8;border-radius:6px;box-shadow:none;padding:15px}
+.kpi label{font-size:10px;color:#687789}
+.kpi strong{font-size:23px;font-weight:650;color:#172536}
+.kpi small{font-size:10px;color:#687789}
+.kpis{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.card h3{font-size:12px;font-weight:650;color:#24364a}
+.section{margin-top:16px}
+th{color:#718092}
+th,td{border-bottom:1px solid #e7ebef}
+.tag{border-radius:4px}
+.action{background:#fff;color:#285f91;border:1px solid #cfd8e1;border-radius:4px}
+.action:hover{border-color:#285f91}
+.track{background:#e9eef3}.fill{background:#176b67}
+.citycard{background:#fff;border:1px solid #dce2e8;border-radius:6px}
+.stamp{border-radius:4px;background:#fbf6e9;border-color:#ead9b5;color:#77561d}
+.footer{color:#7b8794;border-color:#dce2e8}
+#page-decisions,#page-sales,#page-market,#page-revenue{display:none!important}
+#ownerFilter{display:none!important}
+#page-overview .grid.g2.section .card:nth-child(2),
+#page-overview .grid.g3.section .card:nth-child(2),
+#page-overview .grid.g3.section .card:nth-child(3){display:none}
+#page-overview .grid.g3.section{grid-template-columns:minmax(0,1fr)}
+#page-overview .grid.g2.section{grid-template-columns:minmax(0,1fr)}
+@media(max-width:1150px){.kpis{grid-template-columns:repeat(3,minmax(0,1fr))}.shell{grid-template-columns:195px 1fr}}
+@media(max-width:780px){.shell{display:block}.side{position:relative;height:auto;border-bottom:1px solid var(--line)}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.top{padding:12px}.content{padding:16px 13px}}
 </style></head>
 <body><div class="shell">
 <aside class="side">
@@ -12,13 +59,13 @@
  <div class="navgroup"><label>Performance</label>
   <button class="navbtn active" data-page="overview"><span class="ico">◈</span>Performance Overview</button>
   <button class="navbtn" data-page="marketing"><span class="ico">↗</span>Campaign Intelligence</button>
-  <button class="navbtn" data-page="leads"><span class="ico">☷</span>Lead Attribution & Quality</button>
-  <button class="navbtn" data-page="reports"><span class="ico">▤</span>Reports & Optimisation</button>
+  <button class="navbtn" data-page="leads"><span class="ico">☷</span>Lead Quality & Attribution</button>
+  <button class="navbtn" data-page="reports"><span class="ico">▤</span>Performance Reports</button>
  </div>
- <div class="navgroup"><label>Measurement</label><button class="navbtn" data-page="admin"><span class="ico">⚙</span>Tracking & Data Quality</button></div>
+ <div class="navgroup"><label>Measurement</label><button class="navbtn" data-page="admin"><span class="ico">⚙</span>Measurement & Data Quality</button></div>
 </aside>
 <div class="main">
-<header class="top"><div class="toprow"><div><h1 id="topTitle">CEO Overview</h1><p>Media investment → attributed leads → qualified leads → site visits → bookings</p></div><div class="filters"><select id="period"><option value="90">Last 90 days</option><option value="30">Last 30 days</option><option value="mtd">Month to date</option><option value="qtd">Quarter to date</option><option value="fy">Financial year</option></select><select id="cityFilter"><option value="all">All cities</option><option>Bengaluru</option><option>Hyderabad</option><option>Pune</option><option>Navi Mumbai</option></select><select id="ownerFilter"><option value="all">All sales owners</option><option>Riya Shah</option><option>Aarav Mehta</option><option>Neha Iyer</option><option>Kabir Rao</option><option>Ananya Das</option><option>Ishaan Kapoor</option></select></div></div></header>
+<header class="top"><div class="toprow"><div><h1 id="topTitle">Performance Overview</h1><p>Paid media performance · lead quality · conversion efficiency</p></div><div class="filters"><select id="period"><option value="90">Last 90 days</option><option value="30">Last 30 days</option><option value="mtd">Month to date</option><option value="qtd">Quarter to date</option><option value="fy">Financial year</option></select><select id="cityFilter"><option value="all">All cities</option><option>Bengaluru</option><option>Hyderabad</option><option>Pune</option><option>Navi Mumbai</option></select></div></div></header>
 <main class="content">
 <div class="notice"><b>Prototype data notice:</b> All buyer records, salespeople, campaign metrics, activity history, bookings, commission and collections in this version are synthetic examples. This is an interactive front-end prototype using synthetic records, not connected ad accounts, analytics or CRM data. Do not use its figures for business decisions.</div>
 
@@ -53,7 +100,7 @@
 </section>
 
 <section class="page" id="page-marketing">
- <div class="pagehead"><div><div class="eyebrow">Acquisition performance</div><h2>Marketing Intelligence</h2><p>Trace investment from platform and campaign through lead quality, site visits and bookings.</p></div></div>
+ <div class="pagehead"><div><div class="eyebrow">Acquisition performance</div><h2>Campaign Intelligence</h2><p>Trace investment from platform and campaign through lead quality, site visits and bookings.</p></div></div>
  <div class="kpis" id="marketingKpis"></div>
  <div class="card section"><h3>KPIs and optimisation rules</h3>
   <div class="grid g3">
@@ -90,7 +137,7 @@
 </section>
 
 <section class="page" id="page-leads">
- <div class="pagehead"><div><div class="eyebrow">Customer-level traceability</div><h2>Lead 360°</h2><p>Every buyer record linked to source, owner, project, qualification, activities and commercial outcome.</p></div></div>
+ <div class="pagehead"><div><div class="eyebrow">Customer-level traceability</div><h2>Lead Quality & Attribution</h2><p>Every buyer record linked to source, owner, project, qualification, activities and commercial outcome.</p></div></div>
  <div class="kpis" id="leadKpis"></div>
  <div class="card section"><div class="sectionhead"><div><h3>Lead register</h3><p>Select any record to inspect its complete journey and activity timeline.</p></div><input class="search" id="leadSearch" placeholder="Search lead, buyer, project, campaign or owner"></div><div class="tablewrap"><table><thead><tr><th>Lead ID</th><th>Buyer</th><th>City</th><th>Project</th><th>Source / campaign</th><th>Owner</th><th>Stage</th><th>Last activity</th><th>Next action</th><th>Ageing</th><th>Open</th></tr></thead><tbody id="leadRows"></tbody></table></div></div>
  <div class="grid g3 section"><div class="card"><h3>Lead identity</h3><p class="muted">Lead ID, buyer contact, consent, duplicate master ID and created timestamp.</p></div><div class="card"><h3>Qualification profile</h3><p class="muted">Budget range, configuration, purchase timeline, preferred location and SQL decision.</p></div><div class="card"><h3>Attribution & ownership</h3><p class="muted">First/last source, UTM, campaign identifiers, assigned owner and reassignment history.</p></div></div>
@@ -105,7 +152,7 @@
 </section>
 
 <section class="page" id="page-reports">
- <div class="pagehead"><div><div class="eyebrow">Performance over time</div><h2>Reports & Forecasts</h2><p>Consistent week, month and quarter reporting using each stage's actual event date.</p></div></div>
+ <div class="pagehead"><div><div class="eyebrow">Performance over time</div><h2>Performance Reports</h2><p>Consistent week, month and quarter reporting using each stage's actual event date.</p></div></div>
  <div class="card"><div class="pillrow"><button class="pillbtn active" data-periodtab="week">Weekly</button><button class="pillbtn" data-periodtab="month">Monthly</button><button class="pillbtn" data-periodtab="quarter">Quarterly</button></div><div class="tablewrap section"><table><thead><tr><th>Period</th><th>Spend</th><th>Leads</th><th>MQL</th><th>SQL</th><th>Visits</th><th>Bookings</th><th>GTV</th><th>Commission earned</th><th>Cash received</th><th>Cost / SQL</th></tr></thead><tbody id="periodRows"></tbody></table></div></div>
  <div class="grid g2 section"><div class="card"><h3>Forecast methodology</h3><div class="callout"><b>Booking forecast</b><p>Open pipeline × stage-specific historical conversion probability, adjusted for project, city and time-to-close.</p></div><div class="callout"><b>Commission forecast</b><p>Expected bookings × contractual commission terms and milestone probability.</p></div><div class="callout"><b>Cash forecast</b><p>Invoice due schedule × collection probability, net of overdue and disputed invoices.</p></div></div><div class="card"><h3>Forecast confidence & guardrails</h3><p class="muted">Display base, upside and downside scenarios, sample size, assumptions, last refresh date and forecast error. Never mix pipeline forecasts with realised bookings or collections.</p><span class="tag warn">Requires historical conversion data</span></div></div>
  <div class="card section"><h3>Period-over-period comparison dimensions</h3><div class="grid g3"><div><b>Acquisition</b><p class="muted">Spend, CPL, cost per SQL, source mix, lead validity.</p></div><div><b>Sales</b><p class="muted">Contact SLA, SQL rate, visit rate, booking conversion, sales velocity.</p></div><div><b>Commercial</b><p class="muted">GTV, commission earned, invoice value, cash received, outstanding.</p></div></div></div>
@@ -169,7 +216,7 @@ const fmt=n=>'₹'+Math.round(n).toLocaleString('en-IN');
 const moneyL=n=>'₹'+(n/100000).toFixed(2)+'L';
 const bookings=leads.filter(l=>l.booking).map((l,i)=>({ref:'BK-20'+(i+1),lead:l,gtv:[17900000,11000000,7700000][i]||0,rate:commissionRate,invoice:[269000,165000,116000][i]||0,received:[180000,0,116000][i]||0,invoiceRef:'INV-20'+(i+1),invoiceDate:['2026-12-01','2026-12-05','2026-11-18'][i]||'2026-12-10',dueDate:['2026-12-15','2026-12-20','2026-12-03'][i]||'2026-12-25'}));
 const stageOrder=['New','Contacted','MQL','SQL','Visit Scheduled','Visit Completed','Negotiation','Booked','Lost'];
-function filtered(){const city=document.getElementById('cityFilter').value,owner=document.getElementById('ownerFilter').value;return leads.filter(l=>(city==='all'||l.city===city)&&(owner==='all'||l.owner===owner));}
+function filtered(){const city=document.getElementById('cityFilter').value;return leads.filter(l=>(city==='all'||l.city===city));}
 function count(a,fn){return a.filter(fn).length}
 function pct(a,b){return b?((a/b)*100).toFixed(1)+'%':'—'}
 function tag(stage){const cls=stage==='Booked'||stage==='Visit Completed'?'good':stage==='Lost'?'bad':stage==='SQL'||stage==='Negotiation'?'purple':stage==='New'?'warn':'';return '<span class="tag '+cls+'">'+stage+'</span>'}
@@ -205,9 +252,9 @@ function renderReport(k){document.getElementById('periodRows').innerHTML=reports
 function renderAdmin(){document.getElementById('integrationCards').innerHTML=[['CRM / lead source','Not connected','Connect CRM API or scheduled CSV import.'],['Google Ads / Meta','Not connected','Import campaign, spend and click identifiers.'],['Finance / accounting','Not connected','Import invoice, receipt and commission ledger.']].map(x=>'<div class="card"><span class="tag bad">'+x[1]+'</span><h3 style="margin-top:10px">'+x[0]+'</h3><p class="muted">'+x[2]+'</p></div>').join('');
 document.getElementById('qualityRows').innerHTML=[['Missing call / activity timestamp',3,'Sales SLA and funnel velocity become unreliable','Require activity logging','Sales Ops'],['Ad set and ad IDs unavailable',18,'Cannot validate creative-level attribution','Import platform identifiers','Marketing Ops'],['Invoice-to-booking reconciliation',1,'Commission outstanding may be misstated','Reconcile booking and invoice references','Finance'],['Lead duplicate check',2,'Inflated lead counts and source credit','Create deduplication rules','CRM Admin'],['No exact micro-market geocode',18,'Map and locality analysis incomplete','Capture verified locality / coordinates','Data Ops']].map(r=>'<tr><td>'+r[0]+'</td><td>'+r[1]+'</td><td>'+r[2]+'</td><td>'+r[3]+'</td><td>'+r[4]+'</td><td><span class="tag warn">Demo issue</span></td></tr>').join('');}
 function renderAll(){renderOverview();renderMarketing();renderSales();renderMarket();renderLeads();renderRevenue();renderAdmin();}
-function showPage(name){document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id==='page-'+name));document.querySelectorAll('.navbtn').forEach(b=>b.classList.toggle('active',b.dataset.page===name));const btn=document.querySelector('[data-page="'+name+'"]');document.getElementById('topTitle').textContent=btn?btn.textContent.trim():'CEO Overview';if(name==='decisions')document.getElementById('decisionChecklist').innerHTML='<div class="metricline"><span>Channel economics reviewed</span><b>Pending</b></div><div class="metricline"><span>Sales capacity confirmed</span><b>Pending</b></div><div class="metricline"><span>Project demand validated</span><b>Pending</b></div><div class="metricline"><span>Collections reconciled</span><b>Pending</b></div>';}
+function showPage(name){document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id==='page-'+name));document.querySelectorAll('.navbtn').forEach(b=>b.classList.toggle('active',b.dataset.page===name));const btn=document.querySelector('[data-page="'+name+'"]');document.getElementById('topTitle').textContent=btn?btn.textContent.trim():'Performance Overview';if(name==='decisions')document.getElementById('decisionChecklist').innerHTML='<div class="metricline"><span>Channel economics reviewed</span><b>Pending</b></div><div class="metricline"><span>Sales capacity confirmed</span><b>Pending</b></div><div class="metricline"><span>Project demand validated</span><b>Pending</b></div><div class="metricline"><span>Collections reconciled</span><b>Pending</b></div>';}
 document.querySelectorAll('.navbtn').forEach(b=>b.addEventListener('click',()=>showPage(b.dataset.page)));
-document.getElementById('cityFilter').addEventListener('change',renderAll);document.getElementById('ownerFilter').addEventListener('change',renderAll);document.getElementById('period').addEventListener('change',()=>renderAll());
+document.getElementById('cityFilter').addEventListener('change',renderAll);document.getElementById('period').addEventListener('change',()=>renderAll());
 document.getElementById('leadSearch').addEventListener('input',renderLeads);
 document.querySelectorAll('[data-periodtab]').forEach(b=>b.addEventListener('click',()=>renderReport(b.dataset.periodtab)));
 document.getElementById('clearCampaign').addEventListener('click',()=>{showPage('leads');document.getElementById('leadSearch').value='';renderLeads()});
